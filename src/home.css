@@ -132,12 +132,14 @@ header.sticky {
 }
 .brand {
   width: 230px;
-  display: block;
+  display: flex;
+  align-items: center;
+  aspect-ratio: 4.6;
+  overflow: hidden;
 }
 .brand img {
   width: 100%;
-  height: 75px;
-  object-fit: contain;
+  height: auto;
 }
 nav {
   display: flex;
@@ -1204,9 +1206,6 @@ dt {
   header .brand {
     width: 165px;
   }
-  header .brand img {
-    height: 48px;
-  }
   nav {
     display: none;
   }
@@ -1743,14 +1742,12 @@ dt {
 @media (min-width:1251px) and (max-width:1600px){
   header:not(.interior-header){top:10px;height:60px;padding-top:0;padding-bottom:0;}
   header.sticky:not(.interior-header){top:0;}
-  header:not(.interior-header) .brand img{height:40px;object-position:left center;}
   .hero-copy h1{font-size:49.846153846px;line-height:1.05;max-width:470px;margin:0 auto;}
   .hero-copy p{font-size:14px;line-height:28px;max-width:470px;margin:14px auto 28px;}
 }
 @media (max-width:1250px){
   header,header.sticky{height:40px;padding:0;top:0;background:#000;justify-content:center;}
   header .brand{width:140px;}
-  header .brand img{height:32px;}
   header nav{display:none;}
   .menu-toggle{display:flex;position:absolute;left:0;top:0;width:40px;height:40px;flex-direction:column;gap:5px;align-items:center;justify-content:center;}
   .menu-toggle span{width:20px;height:2px;background:#111;}
@@ -1793,7 +1790,7 @@ dt {
 dialog.navigation-drawer{position:fixed;inset:0 auto 0 0;margin:0;width:min(280px,85vw);max-width:none;height:100dvh;max-height:none;background:#222;overflow:hidden;animation:drawer-enter .5s both;}
 dialog.navigation-drawer::backdrop{background:#0003;}.navigation-drawer.is-closing{animation:drawer-exit .5s both;}.navigation-drawer>.close{width:35px;height:35px;font-size:25px;}
 .navigation-drawer .mobile-nav{width:100%;height:100%;max-height:none;padding:40px 28px 60px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;}
-.navigation-drawer .brand{position:static;display:block;width:170px;height:auto;margin:0;}.navigation-drawer .brand img{width:100%;height:auto;}.navigation-drawer h2{font:600 20px/36px Poppins,sans-serif;text-transform:none;margin:35px 0 10px;}
+.navigation-drawer .brand{width:170px;}.navigation-drawer h2{font:600 20px/36px Poppins,sans-serif;text-transform:none;margin:35px 0 10px;}
 .navigation-drawer nav{display:block;}.navigation-drawer nav a{font:400 16px/30px Poppins,sans-serif;padding:8px 0;}.navigation-drawer nav a.sub{position:relative;padding-left:15px;font-size:14px;line-height:28px;color:#eee;}.navigation-drawer nav a.sub:before{content:'';position:absolute;left:0;top:50%;width:6px;height:1px;background:currentColor;}.navigation-drawer nav a:hover,.navigation-drawer nav a[aria-current]{color:var(--yellow);}
 .mobile-search-button,.mobile-menu-close{display:block;width:100%;padding:12px;border:1px solid #666;background:transparent;color:#fff;margin-top:30px;cursor:pointer;font:14px Poppins,sans-serif;}.mobile-search-button:hover{background:var(--yellow);color:#111;}.mobile-menu-close{border:0;text-align:left;}
 @keyframes drawer-enter{from{transform:translateX(-100%);}to{transform:translateX(0);}}@keyframes drawer-exit{from{transform:translateX(0);}to{transform:translateX(-100%);}}
@@ -1896,7 +1893,6 @@ dialog.navigation-drawer::backdrop{background:#0003;}.navigation-drawer.is-closi
 }
 @media(min-width:1251px) and (max-width:1600px){
   header.interior-header{height:60px;}
-  header.interior-header .brand img{height:40px;object-position:left center;}
 }
 @media(max-width:1600px){.page-title-content{padding:0 max(15px,calc((100% - 1370px)/2));}}
 @media(max-width:1450px){.page-title-content{padding:0 max(15px,calc((100% - 1170px)/2));}}
@@ -2005,22 +2001,3 @@ dialog.search-dialog{position:fixed;inset:0;margin:0;width:100vw;height:100dvh;m
 .search-dialog .search-results a{padding:14px 0;border-bottom:1px solid #e1e1e1;gap:12px;}
 .search-dialog .search-results a:hover{color:#9c7200;}
 @keyframes search-open{from{opacity:0;}to{opacity:1;}}
-
-/* Frame the supplied horizontal artwork without its outer margins. */
-.brand-crop {
-  display: block;
-  position: relative;
-  width: 100%;
-  aspect-ratio: 680 / 164;
-  overflow: hidden;
-  border-radius: 5px;
-  background: white;
-}
-.brand .brand-crop img {
-  position: absolute;
-  left: -44.118%;
-  top: -173.78%;
-  width: 185.294%;
-  max-width: none;
-  height: auto !important;
-}

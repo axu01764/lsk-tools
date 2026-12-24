@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "Locanex Power Tools",
-    "logo": "/media/locanex-logo.jpg"
+    "logo": "/media/locanex-light.png"
   },
   "publicUrl": "https://locanex-power-tools.vercel.app/",
   "innerBannerBackground": "/media/hero-workshop-v1.png",

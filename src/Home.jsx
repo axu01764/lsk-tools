@@ -41,7 +41,7 @@ const Arrow = () => (
 );
 const Logo = () => (
   <a className="brand" href="/" aria-label="Locanex Power Tools home">
-    <span className="brand-crop"><img src={site.brand.logo} alt={site.brand.name} /></span>
+    <img src={site.brand.logo} alt={site.brand.name} />
   </a>
 );
 const More = ({ href, children = "READ MORE", revealDelay }) => (
@@ -263,7 +263,7 @@ function Hero() {
           </radialGradient>
         </defs>
         <path fill="url(#paint-inset)" d="M424 184Q423 142 445 127Q507 66 568 123Q594 149 592 196L584 221L574 226L548 250L470 252L443 228L439 215L429 208Z" />
-        <g transform="translate(562 176) scale(.84)" fill="white">
+        <g transform="translate(508 174) scale(2.52)" fill="white">
           <path d="M-10 -14L-20 0L-10 14M10 -14L20 0" fill="none" stroke="white" strokeWidth="7" />
           <circle cx="-10" cy="-14" r="6" /><circle cx="-20" r="6" /><circle cx="-10" cy="14" r="6" />
           <circle cx="10" cy="-14" r="6" /><circle cx="20" r="6" /><circle cx="10" cy="14" r="6" />
