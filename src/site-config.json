@@ -1,9 +1,9 @@
 {
   "brand": {
-    "name": "LSK Tools",
-    "logo": "/media/logo-transparent.png"
+    "name": "Locanex Power Tools",
+    "logo": "/media/locanex-logo.jpg"
   },
-  "publicUrl": "https://lsk-tools.vercel.app/",
+  "publicUrl": "https://locanex-power-tools.vercel.app/",
   "innerBannerBackground": "/media/hero-workshop-v1.png",
   "motion": {
     "autoplayMs": 5000,
@@ -19,7 +19,7 @@
     {
       "title": "Cordless Drill",
       "productId": "cordless-impact-drill-21v-50nm",
-      "description": "Power tools for your next project. Explore the LSK Tools cordless range."
+      "description": "Power tools for your next project. Explore the Locanex Power Tools cordless range."
     },
     {
       "title": "Impact Wrench",

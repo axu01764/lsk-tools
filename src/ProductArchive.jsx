@@ -29,7 +29,7 @@ export default function ProductArchive({category='',products=catalogue}){
     <label>Search products<input type="search" placeholder="Product name, voltage or torque" value={query} onChange={event=>updateQuery(event.target.value)}/></label>
     <h2>Product Category</h2><ul><li><a href="/product/" aria-current={!category?'page':undefined}>All products<span>{products.length}</span></a></li>{categories.map(name=><li key={name}><a href={'/product/'+slug(name)+'/'} aria-current={category===name?'page':undefined}>{name}<span>{products.filter(item=>item.category===name).length}</span></a></li>)}</ul>
     <h2>Featured Products</h2><div className="product-side-related">{products.slice(0,2).map(item=><a key={item.id} href={'/product/'+item.id+'/'}><img src={item.image} alt="" loading="lazy"/><span>{item.name}</span></a>)}</div>
-    <div className="product-side-contact"><h3>Contact Us</h3><p>Discuss your model, quantity and destination with LSK Tools.</p><a href="/contact/">Prepare an enquiry →</a></div>
+    <div className="product-side-contact"><h3>Contact Us</h3><p>Discuss your model, quantity and destination with Locanex Power Tools.</p><a href="/contact/">Prepare an enquiry →</a></div>
   </aside><div className="product-page-content"><em>Product Classification</em><h2 className="archive-heading">{category||'Our product range'}</h2>
     {grouped ? <div className="product-classifications">{categories.map(name=>{
       const items=products.filter(item=>item.category===name),href='/product/'+slug(name)+'/';

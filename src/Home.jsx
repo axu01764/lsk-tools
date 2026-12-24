@@ -40,8 +40,8 @@ const Arrow = () => (
   <img className="arrow" src="/design/images/icon-more.png" alt="" />
 );
 const Logo = () => (
-  <a className="brand" href="/" aria-label="LSK Tools home">
-    <img src={site.brand.logo} alt={site.brand.name} />
+  <a className="brand" href="/" aria-label="Locanex Power Tools home">
+    <span className="brand-crop"><img src={site.brand.logo} alt={site.brand.name} /></span>
   </a>
 );
 const More = ({ href, children = "READ MORE", revealDelay }) => (
@@ -254,7 +254,22 @@ function Hero() {
       }}
     >
       <div className="hero-photo" />
-      <img className="paint" src="/media/paint.png" alt="" />
+      <svg className="paint" viewBox="0 0 640 426.667" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+        <image href="/media/paint.png" width="640" height="426.667" />
+        <defs>
+          <radialGradient id="paint-inset">
+            <stop stopColor="#201f18" />
+            <stop offset="1" stopColor="#0c0b08" />
+          </radialGradient>
+        </defs>
+        <path fill="url(#paint-inset)" d="M424 184Q423 142 445 127Q507 66 568 123Q594 149 592 196L584 221L574 226L548 250L470 252L443 228L439 215L429 208Z" />
+        <g transform="translate(562 176) scale(.84)" fill="white">
+          <path d="M-10 -14L-20 0L-10 14M10 -14L20 0" fill="none" stroke="white" strokeWidth="7" />
+          <circle cx="-10" cy="-14" r="6" /><circle cx="-20" r="6" /><circle cx="-10" cy="14" r="6" />
+          <circle cx="10" cy="-14" r="6" /><circle cx="20" r="6" /><circle cx="10" cy="14" r="6" />
+          <circle r="6" fill="#ffbb20" />
+        </g>
+      </svg>
       {site.hero.map((slide, j) => (
         <div
           className={"hero-slide " + (i === j ? "active" : "")}
@@ -302,12 +317,12 @@ export function AboutPage({content=aboutContent}) {
   return <main className="interior about-page-full"><PageTitle>About Us</PageTitle>
     <section className="company-intro company-container"><div className="company-picture"><span className="company-side-label" aria-hidden="true">ABOUT US</span><img src={content.image} alt={content.imageAlt}/><strong>{content.badge}</strong></div><div className="company-copy"><em>About Us</em><h2>{content.title}</h2>{content.intro.map((paragraph,index)=><p key={index}>{paragraph}</p>)}<div className="company-links"><More href="/corporate-culture/">Corporate culture</More><More href="/factory/">Factory</More></div></div></section>
     {site.companyStats.length>0 && <section className="company-statistics company-container" aria-label="Company facts">{site.companyStats.map(stat=><AnimatedFact key={stat.label} stat={stat}/>)}</section>}
-    <section className="company-video"><div className="company-container"><div className="company-copy"><em>Inside LSK Tools</em><h2>{content.videoHeading}</h2><p>{content.videoText}</p><More href="/factory/">Explore the factory</More></div><button className="company-video-trigger" ref={trigger} onClick={()=>setVideoOpen(true)} aria-label="Play LSK Tools workshop video"><img src={site.video.poster} alt="LSK Tools factory video preview"/><span className="play"><span className="play-ripple" aria-hidden="true"/></span></button></div></section>
-    <section className="company-services company-container"><em>Explore LSK Tools</em><h2>From selection to enquiry</h2><div className="company-service-grid">{content.services.map(item=><a key={item.title} href={item.href}><span className="company-service-icon" aria-hidden="true">{item.icon}</span><h3>{item.title}</h3><p>{item.text}</p><span className="company-service-more" aria-hidden="true">→</span></a>)}</div></section>
+    <section className="company-video"><div className="company-container"><div className="company-copy"><em>Inside Locanex Power Tools</em><h2>{content.videoHeading}</h2><p>{content.videoText}</p><More href="/factory/">Explore the factory</More></div><button className="company-video-trigger" ref={trigger} onClick={()=>setVideoOpen(true)} aria-label="Play Locanex Power Tools workshop video"><img src={site.video.poster} alt="Locanex Power Tools factory video preview"/><span className="play"><span className="play-ripple" aria-hidden="true"/></span></button></div></section>
+    <section className="company-services company-container"><em>Explore Locanex Power Tools</em><h2>From selection to enquiry</h2><div className="company-service-grid">{content.services.map(item=><a key={item.title} href={item.href}><span className="company-service-icon" aria-hidden="true">{item.icon}</span><h3>{item.title}</h3><p>{item.text}</p><span className="company-service-more" aria-hidden="true">→</span></a>)}</div></section>
     <section className="company-development"><div className="company-container"><div className="company-collage">{content.developmentImages.map((item,index)=><img key={item.src} src={item.src} alt={item.alt} loading="lazy" className={'company-collage-'+index}/>)}</div><div className="company-copy"><em>Product development</em><h2>{content.developmentHeading}</h2><p>{content.developmentText}</p><More href="/oem-odm/">OEM / ODM</More></div></div></section>
-    <section className="company-documents company-container"><em>Product information</em><h2>Documentation & certifications</h2>{site.certificates.length ? <CertificateGallery/> : <><p>Contact LSK Tools to request documentation for the specific models and destination market in your enquiry.</p><More href="/capacity/strict-quality-control/international-certification.html">Product documentation</More></>}</section>
+    <section className="company-documents company-container"><em>Product information</em><h2>Documentation & certifications</h2>{site.certificates.length ? <CertificateGallery/> : <><p>Contact Locanex Power Tools to request documentation for the specific models and destination market in your enquiry.</p><More href="/capacity/strict-quality-control/international-certification.html">Product documentation</More></>}</section>
     {site.partners.length>0 && <section className="company-container company-partners"><h2>Partners</h2><div className="partner-logos">{site.partners.map(partner=><img key={partner.name} src={partner.logo} alt={partner.name}/>)}</div></section>}
-    {videoOpen && <Modal title="LSK Tools workshop video" close={()=>setVideoOpen(false)} returnFocus={trigger}><video controls autoPlay playsInline src={site.video.src}/></Modal>}
+    {videoOpen && <Modal title="Locanex Power Tools workshop video" close={()=>setVideoOpen(false)} returnFocus={trigger}><video controls autoPlay playsInline src={site.video.src}/></Modal>}
   </main>;
 }
 function About() {
@@ -318,7 +333,7 @@ function About() {
     <section ref={parallaxRef} className="about" style={{'--factory-poster': `url("${site.video.poster}")`}}>
       <div className="about-backdrop" aria-hidden="true" />
       <div className="about-copy">
-        <em className="reveal home-reveal" style={{'--reveal-delay':'.3s'}}>ABOUT LSK TOOLS</em>
+        <em className="reveal home-reveal" style={{'--reveal-delay':'.3s'}}>ABOUT LOCANEX POWER TOOLS</em>
         <h2 className="reveal home-reveal" style={{'--reveal-delay':'.4s'}}>
           <strong>Power for</strong>{" "}
           <br />
@@ -327,7 +342,7 @@ function About() {
           project
         </h2>
         <p className="reveal home-reveal" style={{'--reveal-delay':'.5s'}}>
-          Explore cordless drills and impact wrenches from LSK Tools. Compare
+          Explore cordless drills and impact wrenches from Locanex Power Tools. Compare
           product specifications, browse the catalogue and see our factory
           video.
         </p>
@@ -342,16 +357,16 @@ function About() {
       <button
         className="factory"
         ref={videoTrigger}
-        aria-label="Play LSK Tools factory video"
+        aria-label="Play Locanex Power Tools factory video"
         onClick={() => V(true)}
       >
-        <img src={site.video.poster} alt="LSK Tools factory video preview" />
+        <img src={site.video.poster} alt="Locanex Power Tools factory video preview" />
         <span className="play reveal home-reveal home-play-reveal" style={{'--reveal-delay':'.6s'}}><span className="play-ripple" aria-hidden="true" /></span>
       </button>
       <More href="/about/" revealDelay=".7s" />
       <Sparks />
       {v && (
-        <Modal title="LSK Tools factory video" close={() => V(false)} returnFocus={videoTrigger}>
+        <Modal title="Locanex Power Tools factory video" close={() => V(false)} returnFocus={videoTrigger}>
           <video controls autoPlay playsInline src={site.video.src} />
         </Modal>
       )}
@@ -427,7 +442,7 @@ function Form({expanded = false, productName = '', company = false, question=fal
         );
         const a = document.createElement("a");
         a.href = url;
-        a.download = "lsk-tools-enquiry.json";
+        a.download = "locanex-power-tools-enquiry.json";
         a.click();
         setDownloadUrl(url);
         S("Your enquiry file is ready. Check your browser downloads. It has not been sent.");
@@ -460,7 +475,7 @@ function Form({expanded = false, productName = '', company = false, question=fal
         {compact ? 'Download enquiry file. Not sent online.' : 'This preview downloads your enquiry. Online sending is not connected.'}
       </small>
       <p role="status">{status}</p>
-      {downloadUrl && <a className="enquiry-download" href={downloadUrl} download="lsk-tools-enquiry.json">Download enquiry file again</a>}
+      {downloadUrl && <a className="enquiry-download" href={downloadUrl} download="locanex-power-tools-enquiry.json">Download enquiry file again</a>}
     </form>
   );
 }
@@ -489,7 +504,7 @@ function Footer() {
         ))}
       </div>
       <div>
-        <h3>CONTACT LSK TOOLS</h3>
+        <h3>CONTACT LOCANEX POWER TOOLS</h3>
         <p>Tell us about your next project.</p>
         <a href="/contact/">
           Prepare an enquiry
@@ -497,7 +512,7 @@ function Footer() {
       </div>
       <FooterConnect />
       <p className="copyright">
-        Copyright © {new Date().getFullYear()} LSK Tools. All Rights Reserved.
+        Copyright © {new Date().getFullYear()} Locanex Power Tools. All Rights Reserved.
         {' '}<a href="/privacy-policy/">Privacy Policy</a>
       </p>
     </footer>
@@ -517,7 +532,7 @@ export function News({ home = false, items = site.news }) {
   const renderArticle = entry => <article className={home ? 'reveal home-reveal' : undefined} style={home ? {'--reveal-delay':'.5s'} : undefined} key={entry.id}><time dateTime={entry.date}>{entry.date}</time><h3><a href={newsPath(entry)}>{entry.title}</a></h3><p>{entry.summary}</p>{home ? <a className="news-article-link" href={newsPath(entry)} aria-label={'Read article: '+entry.title}><Arrow/></a> : <More href={newsPath(entry)}>Read article</More>}</article>;
   return <section ref={newsRef} className={home ? 'updates news-module' : 'catalog news-module'}>
     <div className="news-heading"><em className={home ? 'reveal home-reveal' : undefined} style={{'--reveal-delay':'.3s'}}>Latest Updates</em><h2 className={home ? 'reveal home-reveal' : undefined} style={{'--reveal-delay':'.4s'}}>What's <br/><strong>news</strong></h2>{home && <More href="/news/" revealDelay=".6s"/>}</div>
-    {entries.length ? home ? <SlidingRail items={entries} label="company news" className="news-rail" render={renderArticle}/> : <div className="news-list">{entries.map(renderArticle)}</div> : <div className="news-list"><article className="news-empty"><h3>Stay connected with LSK Tools</h3><p>Company updates will appear here when they are published.</p><More href="/contact/">Contact us</More></article></div>}
+    {entries.length ? home ? <SlidingRail items={entries} label="company news" className="news-rail" render={renderArticle}/> : <div className="news-list">{entries.map(renderArticle)}</div> : <div className="news-list"><article className="news-empty"><h3>Stay connected with Locanex Power Tools</h3><p>Company updates will appear here when they are published.</p><More href="/contact/">Contact us</More></article></div>}
     {home && <Sparks/>}
   </section>;
 }
@@ -533,7 +548,7 @@ function Home() {
           <h2 className="reveal home-reveal" style={{'--reveal-delay':'.3s'}}>
             <strong>Popular</strong> products
           </h2>
-          <p className="reveal home-reveal" style={{'--reveal-delay':'.4s'}}>Discover the LSK Tools power tool range.</p>
+          <p className="reveal home-reveal" style={{'--reveal-delay':'.4s'}}>Discover the Locanex Power Tools range.</p>
           <div className="categories">
             {[
               ["Cordless Drills", 1],
@@ -567,7 +582,7 @@ function Home() {
             className="feature-product reveal home-reveal home-reveal-zoom"
             style={{'--reveal-delay':'1.2s'}}
             src={products[1].image}
-            alt="LSK Tools cordless drill"
+            alt="Locanex Power Tools cordless drill"
           />
           <div>
             {[3, 4, 5].map((i) => (
@@ -604,11 +619,11 @@ export function ProductPage({product}) {
   const related=products.filter(item=>item.id!==product.id).sort((a,b)=>Number(b.category===product.category)-Number(a.category===product.category));
   const index=products.findIndex(item=>item.id===product.id);
   const labels={voltage:'Voltage',torque:'Maximum torque',chuck:'Chuck size',speed:'No-load speed',impactRate:'Impact rate'};
-  return <div className="product-page-layout"><aside className="product-page-sidebar"><label>Search categories<input type="search" value={search} onChange={event=>setSearch(event.target.value)} placeholder="Product category"/></label><h2>Product Category</h2><ul>{categories.filter(category=>category.toLowerCase().includes(search.toLowerCase())).map(category=><li key={category}><a aria-current={category===product.category?'true':undefined} href={productCategoryPath(category)}>{category}<span>{products.filter(item=>item.category===category).length}</span></a></li>)}</ul><h2>Related Products</h2><div className="product-side-related">{related.map(item=><a key={item.id} href={'/product/'+item.id+'/'}><img src={item.image} alt="" loading="lazy"/><span>{item.name}</span></a>)}</div><div className="product-side-contact"><h3>Contact Us</h3><p>Discuss your model, quantity and destination with LSK Tools.</p><a href="#product-enquiry">Prepare an enquiry →</a></div></aside>
+  return <div className="product-page-layout"><aside className="product-page-sidebar"><label>Search categories<input type="search" value={search} onChange={event=>setSearch(event.target.value)} placeholder="Product category"/></label><h2>Product Category</h2><ul>{categories.filter(category=>category.toLowerCase().includes(search.toLowerCase())).map(category=><li key={category}><a aria-current={category===product.category?'true':undefined} href={productCategoryPath(category)}>{category}<span>{products.filter(item=>item.category===category).length}</span></a></li>)}</ul><h2>Related Products</h2><div className="product-side-related">{related.map(item=><a key={item.id} href={'/product/'+item.id+'/'}><img src={item.image} alt="" loading="lazy"/><span>{item.name}</span></a>)}</div><div className="product-side-contact"><h3>Contact Us</h3><p>Discuss your model, quantity and destination with Locanex Power Tools.</p><a href="#product-enquiry">Prepare an enquiry →</a></div></aside>
     <div className="product-page-content"><ProductDetail product={product} fullPage/>
       <section className="product-specifications"><h2>Product specifications</h2><table><tbody>{Object.entries(labels).filter(([key])=>product[key]).map(([key,label])=><tr key={key}><th scope="row">{label}</th><td>{product[key]}</td></tr>)}</tbody></table><p>Confirm the required battery, charger, accessories and packaging when requesting a quotation.</p></section>
       <nav className="product-adjacent" aria-label="Adjacent products">{products[index-1] && <a href={'/product/'+products[index-1].id+'/'}>PREV: {products[index-1].name}</a>}{products[index+1] && <a href={'/product/'+products[index+1].id+'/'}>NEXT: {products[index+1].name}</a>}</nav>
-      <section className="product-company"><img src={site.video.poster} alt="LSK Tools workshop" loading="lazy"/><div><em>About Us</em><h2>LSK Tools</h2><p>Explore our workshop and the cordless power tool range. Contact us to confirm the details for your next order.</p><More href="/about/">About LSK Tools</More></div></section>
+      <section className="product-company"><img src={site.video.poster} alt="Locanex Power Tools workshop" loading="lazy"/><div><em>About Us</em><h2>Locanex Power Tools</h2><p>Explore our workshop and the cordless power tool range. Contact us to confirm the details for your next order.</p><More href="/about/">About Locanex Power Tools</More></div></section>
       {site.certificates.length>0 && <section className="product-document-section"><h2>Certificates</h2><CertificateGallery/></section>}
       {site.news.length>0 && <News items={site.news.slice(0,3)}/>}
       <section id="product-enquiry" className="product-enquiry"><h2>Message Feedback</h2><p>Enquiry for {product.name}</p><Form expanded company productName={product.name}/></section>
@@ -627,7 +642,7 @@ export function ProductDetail({ product,fullPage=false }) {
   const labels = {voltage:'Voltage',torque:'Maximum torque',chuck:'Chuck size',speed:'No-load speed',impactRate:'Impact rate'};
   return <section className="detail"><div className="product-gallery">
     <SlidingRail key={galleryVersion} initialPaused={galleryPaused} onPauseChange={setGalleryPaused} initialIndex={selected} items={pictures.map((src,index)=>({src,index}))} label="product images" className="product-image-rail" slidesToShow={1} breakpoint={1000} pausedOverride={zoom} arrows verticalNavigation navigationLabel={pictures.length>1 ? item=><img src={item.src} alt={'View product image '+(item.index+1)}/> : undefined} render={(item,active)=><button ref={active?zoomTrigger:undefined} className="product-zoom" onClick={()=>{select(item.index);setZoom(true);}} aria-label={'Enlarge '+product.name}><img src={item.src} alt={product.name}/><span>View larger +</span></button>}/>
-    </div><div className="product-summary"><em>{product.category}</em><h2>{product.name}</h2>{fullPage ? <><p>{product.description || `${product.name} from LSK Tools. Review the specifications below and tell us the quantity and configuration you require.`}</p><ul>{Object.entries(labels).filter(([key])=>product[key]).slice(0,3).map(([key,label])=><li key={key}>{label}: {product[key]}</li>)}</ul></> : <dl>{Object.entries(labels).filter(([key]) => product[key]).map(([key,label]) => <React.Fragment key={key}><dt>{label}</dt><dd>{product[key]}</dd></React.Fragment>)}</dl>}<More href={fullPage?'#product-enquiry':'/contact/?product=' + encodeURIComponent(product.name)}>ENQUIRE NOW</More></div>
+    </div><div className="product-summary"><em>{product.category}</em><h2>{product.name}</h2>{fullPage ? <><p>{product.description || `${product.name} from Locanex Power Tools. Review the specifications below and tell us the quantity and configuration you require.`}</p><ul>{Object.entries(labels).filter(([key])=>product[key]).slice(0,3).map(([key,label])=><li key={key}>{label}: {product[key]}</li>)}</ul></> : <dl>{Object.entries(labels).filter(([key]) => product[key]).map(([key,label]) => <React.Fragment key={key}><dt>{label}</dt><dd>{product[key]}</dd></React.Fragment>)}</dl>}<More href={fullPage?'#product-enquiry':'/contact/?product=' + encodeURIComponent(product.name)}>ENQUIRE NOW</More></div>
     {zoom && <Modal title={product.name + ' enlarged image'} returnFocus={zoomTrigger} close={closeGallery} onKeyDown={event => {if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();select(value => (value+(event.key==='ArrowLeft'?pictures.length-1:1))%pictures.length);}}}><div className="product-lightbox"><ZoomableImage key={pictures[selected]} src={pictures[selected]} alt={product.name}/>{pictures.length > 1 && <div className="gallery-controls"><button aria-label="Previous image" onClick={() => select((selected+pictures.length-1)%pictures.length)}>←</button><span>{selected+1} / {pictures.length}</span><button aria-label="Next image" onClick={() => select((selected+1)%pictures.length)}>→</button></div>}</div></Modal>}
   </section>;
 }
@@ -640,18 +655,18 @@ function FactoryPage() {
   const entries = factoryGallery.filter(item => category === 'All' || item.category === category);
   const categories = ['All', ...new Set(factoryGallery.map(item => item.category))];
   return <main className="interior"><PageTitle>Factory</PageTitle><section className="factory-page">
-    <div className="factory-intro"><div><em>Inside LSK Tools</em><h2>Take a closer look</h2><p>Explore scenes from our factory video, or watch the full introduction.</p></div><button className="more" ref={videoTrigger} onClick={() => showVideo(true)}>WATCH VIDEO <span aria-hidden="true">▶</span></button></div>
+    <div className="factory-intro"><div><em>Inside Locanex Power Tools</em><h2>Take a closer look</h2><p>Explore scenes from our factory video, or watch the full introduction.</p></div><button className="more" ref={videoTrigger} onClick={() => showVideo(true)}>WATCH VIDEO <span aria-hidden="true">▶</span></button></div>
     <div className="filters" aria-label="Factory gallery categories">{categories.map(item => <button key={item} aria-pressed={category === item} onClick={() => setCategory(item)}>{item}</button>)}</div>
     <div className="factory-grid">{entries.map((item,index) => <figure key={item.src}><button onClick={event => {imageTrigger.current=event.currentTarget;select(index);}} aria-label={'Enlarge ' + item.title}><img src={item.src} alt={item.title} loading="lazy"/><span aria-hidden="true">+</span></button><figcaption>{item.title}</figcaption></figure>)}</div>
-    <p className="gallery-note">Images are stills from the LSK Tools introduction video.</p>
+    <p className="gallery-note">Images are stills from the Locanex Power Tools introduction video.</p>
     {selected !== null && <Modal title={entries[selected].title} close={() => select(null)} returnFocus={imageTrigger} onKeyDown={event=>{if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();select(index=>(index+(event.key==='ArrowRight'?1:entries.length-1))%entries.length);}}}><div className="factory-lightbox"><ZoomableImage key={entries[selected].src} src={entries[selected].src} alt={entries[selected].title}/><div className="gallery-controls"><button aria-label="Previous factory image" onClick={() => select((selected+entries.length-1)%entries.length)}>←</button><span aria-live="polite">{entries[selected].title} · {selected+1}/{entries.length}</span><button aria-label="Next factory image" onClick={() => select((selected+1)%entries.length)}>→</button></div></div></Modal>}
-    {video && <Modal title="LSK Tools factory video" close={() => showVideo(false)} returnFocus={videoTrigger}><video src={site.video.src} poster={site.video.poster} controls autoPlay playsInline/></Modal>}
+    {video && <Modal title="Locanex Power Tools factory video" close={() => showVideo(false)} returnFocus={videoTrigger}><video src={site.video.src} poster={site.video.poster} controls autoPlay playsInline/></Modal>}
   </section></main>;
 }
 function OemPage() {
   return <main className="interior oem-page"><PageTitle>OEM &amp; ODM</PageTitle>
     <div className="oem-body">
-      <div className="oem-product-banner" aria-label="LSK Tools cordless product range">{products.map(product => <a key={product.id} href={'/product/'+product.id+'/'}><img src={product.image} alt={product.name}/></a>)}</div>
+      <div className="oem-product-banner" aria-label="Locanex Power Tools cordless product range">{products.map(product => <a key={product.id} href={'/product/'+product.id+'/'}><img src={product.image} alt={product.name}/></a>)}</div>
       <section className="oem-intro reveal"><em>OEM &amp; ODM</em><h2>{oemContent.title}</h2><p>{oemContent.intro}</p></section>
       <section className="oem-capabilities"><div className="oem-heading reveal"><em>Customized</em><h2>Customization capability</h2></div>
         {oemContent.sections.map((section,index) => {
@@ -664,7 +679,7 @@ function OemPage() {
       </section>
       <section className="oem-quality"><div className="oem-heading reveal"><em>Customized</em><h2>Quality assurance</h2><p>Discuss the checks and documentation required for your order.</p></div><div className="oem-quality-grid">{oemContent.quality.map((item,index) => <article className="reveal" key={item.id}><span className="quality-symbol" aria-hidden="true">{['◇','⚙','✓'][index]}</span><h3>{item.title}</h3><p>{item.body}</p></article>)}</div></section>
       <section className="oem-documents"><div className="oem-heading reveal"><em>Documentation</em><h2>Third party inspection</h2><p>Tell us which test reports or supporting documents your project requires. Availability must be confirmed for the selected model and market.</p></div>{site.certificates.length ? <CertificateGallery/> : <More href="/contact/">REQUEST DOCUMENTATION</More>}</section>
-      <section className="oem-partners"><div><em>Build your next product range</em><h2>Partners</h2><p>Talk to LSK Tools about your business requirements.</p><More href="/contact/">CONTACT US</More></div>{site.partners.length > 0 && <div className="partner-logos">{site.partners.map(partner => <img key={partner.name} src={partner.logo} alt={partner.name}/>)}</div>}</section>
+      <section className="oem-partners"><div><em>Build your next product range</em><h2>Partners</h2><p>Talk to Locanex Power Tools about your business requirements.</p><More href="/contact/">CONTACT US</More></div>{site.partners.length > 0 && <div className="partner-logos">{site.partners.map(partner => <img key={partner.name} src={partner.logo} alt={partner.name}/>)}</div>}</section>
     </div>
   </main>;
 }
@@ -674,11 +689,11 @@ function CapacityPage({path}) {
   const oem = path.includes('oem');
   const index = path === '/capacity/' || path === '/capacity';
   const title = index ? 'Capacity' : oem ? 'OEM & ODM' : quality ? 'Quality control' : 'Intelligent production';
-  const cards = [{title:'Intelligent production',image:factoryGallery[0].src,href:'/capacity/intelligent-production/smart-factory.html',copy:'Explore the workshop through the LSK Tools factory video.'},{title:'Quality control',image:factoryGallery[1].src,href:'/capacity/strict-quality-control/',copy:'Discuss the inspection requirements for your selected tools.'}];
+  const cards = [{title:'Intelligent production',image:factoryGallery[0].src,href:'/capacity/intelligent-production/smart-factory.html',copy:'Explore the workshop through the Locanex Power Tools factory video.'},{title:'Quality control',image:factoryGallery[1].src,href:'/capacity/strict-quality-control/',copy:'Discuss the inspection requirements for your selected tools.'}];
   const group = capacityGroups[quality ? 1 : 0];
   const page = group.pages.find(item => item.path === path) || group.pages[quality ? 1 : 0];
   const matches = group.pages.filter(item => (item.title+' '+item.body.join(' ')).toLowerCase().includes(query.trim().toLowerCase()));
-  return <main className="interior"><PageTitle>{index ? title : group.title}</PageTitle>{index ? <section className="capacity-grid">{cards.map(card => <article key={card.href}><a className="capacity-image" href={card.href}><img src={card.image} alt={card.title}/></a><div><h2>{card.title}</h2><p>{card.copy}</p><More href={card.href}/></div></article>)}</section> : <div className="capacity-layout"><aside className="capacity-sidebar"><input type="search" aria-label="Search capacity topics" placeholder="Search topics…" value={query} onChange={event => setQuery(event.target.value)}/><h2>{group.title}</h2><nav aria-label="Capacity topics">{matches.map(item => <a key={item.path} href={item.path} aria-current={item.path === page.path ? 'page' : undefined}>{item.title}<span aria-hidden="true">›</span></a>)}</nav>{!matches.length && <p role="status">No matching topics.</p>}<div className="capacity-contact"><h3>Contact us</h3><p>Discuss your next product range with LSK Tools.</p><More href="/contact/">PREPARE AN ENQUIRY</More></div><a className="capacity-other" href={capacityGroups[quality ? 0 : 1].pages[0].path}>{capacityGroups[quality ? 0 : 1].title} →</a></aside><article className="capacity-article"><nav className="capacity-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/capacity/">Capacity</a><span>/</span><span>{page.title}</span></nav>{page.image && <figure><img src={page.image} alt={page.imageAlt}/><figcaption>{page.imageAlt}</figcaption></figure>}<h2>{page.title}</h2>{page.body.map(paragraph => <p key={paragraph}>{paragraph}</p>)}{page.video && <video controls playsInline preload="metadata" poster={site.video.poster} src={site.video.src}/>} {page.certificates && <CertificateGallery/>}<More href="/contact/">DISCUSS YOUR REQUIREMENTS</More></article></div>}</main>;
+  return <main className="interior"><PageTitle>{index ? title : group.title}</PageTitle>{index ? <section className="capacity-grid">{cards.map(card => <article key={card.href}><a className="capacity-image" href={card.href}><img src={card.image} alt={card.title}/></a><div><h2>{card.title}</h2><p>{card.copy}</p><More href={card.href}/></div></article>)}</section> : <div className="capacity-layout"><aside className="capacity-sidebar"><input type="search" aria-label="Search capacity topics" placeholder="Search topics…" value={query} onChange={event => setQuery(event.target.value)}/><h2>{group.title}</h2><nav aria-label="Capacity topics">{matches.map(item => <a key={item.path} href={item.path} aria-current={item.path === page.path ? 'page' : undefined}>{item.title}<span aria-hidden="true">›</span></a>)}</nav>{!matches.length && <p role="status">No matching topics.</p>}<div className="capacity-contact"><h3>Contact us</h3><p>Discuss your next product range with Locanex Power Tools.</p><More href="/contact/">PREPARE AN ENQUIRY</More></div><a className="capacity-other" href={capacityGroups[quality ? 0 : 1].pages[0].path}>{capacityGroups[quality ? 0 : 1].title} →</a></aside><article className="capacity-article"><nav className="capacity-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/capacity/">Capacity</a><span>/</span><span>{page.title}</span></nav>{page.image && <figure><img src={page.image} alt={page.imageAlt}/><figcaption>{page.imageAlt}</figcaption></figure>}<h2>{page.title}</h2>{page.body.map(paragraph => <p key={paragraph}>{paragraph}</p>)}{page.video && <video controls playsInline preload="metadata" poster={site.video.poster} src={site.video.src}/>} {page.certificates && <CertificateGallery/>}<More href="/contact/">DISCUSS YOUR REQUIREMENTS</More></article></div>}</main>;
 }
 export function CertificateGallery({items = site.certificates || [], pageSize = 12}) {
   const [page, setPage] = useState(0);
@@ -722,7 +737,7 @@ export function CultureSections({content = cultureContent}) {
   return <div className="culture-body">
     <section className="culture-services"><div className="culture-heading"><em>Corporate culture</em><h2>{content.heading}</h2></div><div className="culture-service-grid">{content.services.map((service,index) => <article key={service.title}><span className="culture-service-icon" aria-hidden="true">{index === 0 ? '◇' : '⚙'}</span><h3><a href={service.href}>{service.title}</a></h3><p>{service.body}</p><More href={service.href}/></article>)}</div></section>
     <section className="culture-history"><em>Every step of the journey</em><h2>Development history</h2>{history.length ? <SlidingRail items={history} label="company history" className="history-rail" breakpoint={1000} cycle navigationLabel={item => item.year} render={item => <div className="history-entry"><strong>{item.year}</strong><div><h3>{item.title}</h3><p>{item.body}</p></div></div>}/> : <p className="culture-empty">Company milestones will appear here when published.</p>}</section>
-    <section className="culture-activities"><div className="culture-heading"><em>Life at LSK Tools</em><h2>Employee care</h2></div>
+    <section className="culture-activities"><div className="culture-heading"><em>Life at Locanex Power Tools</em><h2>Employee care</h2></div>
       {activities.length > 0 && <><div className="culture-tabs" role="tablist" aria-label="Employee care topics">{activities.map((item,index) => <button key={item.id} ref={element => {tabRefs.current[index]=element;}} role="tab" id={'culture-tab-'+item.id} aria-controls={'culture-panel-'+item.id} aria-selected={tabIndex === index} tabIndex={tabIndex === index ? 0 : -1} onClick={() => setTab(index)} onKeyDown={event => {const targets={ArrowRight:(index+1)%activities.length,ArrowLeft:(index+activities.length-1)%activities.length,Home:0,End:activities.length-1};if(event.key in targets){event.preventDefault();chooseTab(targets[event.key]);}}}>{item.label}</button>)}</div>
       <div className="culture-panel" role="tabpanel" id={'culture-panel-'+activity.id} aria-labelledby={'culture-tab-'+activity.id} tabIndex={0} key={activity.id}><p>{activity.description}</p>{activity.images?.length > 0 && <div className="culture-photo-grid">{activity.images.map(image => <figure key={image.src}><img src={image.src} alt={image.alt} loading="lazy"/>{image.caption && <figcaption>{image.caption}</figcaption>}</figure>)}</div>}</div></>}
     </section>
@@ -740,13 +755,13 @@ export function ContactInformation({contact = site.contact}) {
   </section>;
 }
 function ContactPage() {
-  return <main className="interior"><PageTitle>Contact us</PageTitle><div className="contact-layout"><ContactInformation/><section className="contact-enquiry"><div><em>Contact us</em><h2>Get in touch</h2><p>Tell us which tools you are interested in, your quantities and any branding, packaging or inspection requirements.</p><p>Include your destination market and preferred schedule so the details can be reviewed together.</p></div><Form expanded/></section>{site.contact.mapEmbedUrl && <section className="contact-map" aria-label="Factory location"><iframe title="LSK Tools factory location" src={site.contact.mapEmbedUrl} loading="lazy" referrerPolicy="no-referrer"/></section>}</div></main>;
+  return <main className="interior"><PageTitle>Contact us</PageTitle><div className="contact-layout"><ContactInformation/><section className="contact-enquiry"><div><em>Contact us</em><h2>Get in touch</h2><p>Tell us which tools you are interested in, your quantities and any branding, packaging or inspection requirements.</p><p>Include your destination market and preferred schedule so the details can be reviewed together.</p></div><Form expanded/></section>{site.contact.mapEmbedUrl && <section className="contact-map" aria-label="Factory location"><iframe title="Locanex Power Tools factory location" src={site.contact.mapEmbedUrl} loading="lazy" referrerPolicy="no-referrer"/></section>}</div></main>;
 }
 export function FaqPage({items=site.faq||[]}){
   const [active,setActive]=useState(null);
   return <main className="interior"><PageTitle>FAQ</PageTitle><section className="faq-page"><em>Some Frequently Asked Questions</em><h2>You can learn more<br/>from our questions</h2>
     {items.length ? <div className="faq-list">{items.map((item,index)=><section className={'faq-item'+(active===index?' is-open':'')} key={item.question}><h3><button id={'faq-question-'+index} aria-expanded={active===index} aria-controls={'faq-answer-'+index} onClick={()=>setActive(index)}>{item.question}<span aria-hidden="true">{active===index?'−':'+'}</span></button></h3><div className="faq-answer" id={'faq-answer-'+index} role="region" aria-labelledby={'faq-question-'+index} aria-hidden={active!==index} inert={active!==index}><div><p>{item.answer}</p></div></div></section>)}</div> : <p>Frequently asked questions will be added here.</p>}
-    <div className="faq-enquiry"><em>Your Question</em><h2>Ask LSK Tools</h2><Form expanded question/></div></section></main>;
+    <div className="faq-enquiry"><em>Your Question</em><h2>Ask Locanex Power Tools</h2><Form expanded question/></div></section></main>;
 }
 function Interior() {
   const route = resolveRoute(location.pathname, products, site.news);
@@ -780,7 +795,7 @@ function Interior() {
               : path.includes("contact")
                 ? "Contact us"
                 : path.includes("about")
-                  ? "About LSK Tools"
+                  ? "About Locanex Power Tools"
                   : path.includes("capacity")
                     ? "Capacity"
                     : "News")}
@@ -798,7 +813,7 @@ function Interior() {
         <About />
       ) : (
         <section className="content-pending">
-          <h2>LSK Tools</h2>
+          <h2>Locanex Power Tools</h2>
           <p>
             {path.includes("news")
               ? "No company news has been added yet."
