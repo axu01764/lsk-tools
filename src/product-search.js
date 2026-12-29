@@ -1,7 +1,12 @@
+import {specLabels} from './product-specs.js';
 const compact=value=>String(value||'').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]/g,'');
 export function matchesProduct(product,query) {
-  const fields=['name','category','voltage','torque','speed','chuck','impactRate','manufacturerModel'];
+  const fields=['name','category',...Object.keys(specLabels)];
   const text=fields.map(key=>compact(product[key])).join(' ');
-  const terms=query.trim().split(/\s+/).map(compact).filter(Boolean);
-  return terms.every(term=>text.includes(term));
+  // Keep a number and its unit together so 50 Nm cannot match 1450 rpm + 25 Nm.
+  const terms=query.replace(/(\d)\s+(n[·.]?m|rpm|ipm|mm|ah|v|w)\b/gi,'$1$2')
+    .trim().split(/\s+/).map(compact).filter(Boolean);
+  return terms.every(term=>/^\d/.test(term)
+    ? new RegExp('(?:^|[^0-9])'+term+'(?![0-9])').test(text)
+    : text.includes(term));
 }

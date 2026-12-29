@@ -20,7 +20,8 @@ import FooterConnect from './FooterConnect.jsx';
 import {productCategories,productCategoryPath} from './product-categories.js';
 import ZoomableImage from './ZoomableImage.jsx';
 import {matchesProduct} from './product-search.js';
-const media = products.map((p) => p.image.replace("/media/", ""));
+import {productLabel, specLabels as labels, highlights} from './product-specs.js';
+const featured = products.slice(0,3);
 const nav = [
   ["Home", "/"],
   ["About Us", "/about/"],
@@ -201,7 +202,7 @@ function Header() {
                 .filter(p => matchesProduct(p,q))
                 .map((p) => (
                   <a href={"/product/" + p.id + "/"} key={p.id}>
-                    {p.name}
+                    {productLabel(p)}
                     <Arrow />
                   </a>
                 ))}
@@ -306,8 +307,8 @@ function Hero() {
   );
 }
 function Carousel() {
-  return <SlidingRail items={products} className="product-carousel" label="popular products" arrows render={p => <article className="paint-card">
-    <div className="card-copy"><h3>{p.name}</h3><div className="bars"/><p>{p.voltage} power. {p.torque} maximum torque.<br/>{p.speed}.</p><a href={'/product/'+p.id+'/'}>More Details <Arrow/></a></div>
+  return <SlidingRail items={featured} className="product-carousel" label="popular products" arrows render={p => <article className="paint-card">
+    <div className="card-copy"><h3>{p.name}</h3><div className="bars"/><p>{highlights(p)}<br/>{p.speed || p.rotationSpeed}</p><a href={'/product/'+p.id+'/'}>More Details <Arrow/></a></div>
     <a className="card-product" href={'/product/'+p.id+'/'}><img src={p.image} alt={p.name}/></a>
   </article>}/>;
 }
@@ -497,10 +498,8 @@ function Footer() {
       </div>
       <div>
         <h3>PRODUCT</h3>
-        {products.map((p) => (
-          <a key={p.id} href={"/product/" + p.id + "/"}>
-            {p.name}
-          </a>
+        {productCategories(products).map(category => (
+          <a key={category} href={productCategoryPath(category)}>{category}</a>
         ))}
       </div>
       <div>
@@ -616,18 +615,17 @@ export function PartnersSection({items=site.partners}) {
 export function ProductPage({product}) {
   const [search,setSearch]=useState('');
   const categories=[...new Set(products.map(item=>item.category))];
-  const related=products.filter(item=>item.id!==product.id).sort((a,b)=>Number(b.category===product.category)-Number(a.category===product.category));
+  const related=products.filter(item=>item.id!==product.id).sort((a,b)=>Number(b.category===product.category)-Number(a.category===product.category)).slice(0,4);
   const index=products.findIndex(item=>item.id===product.id);
-  const labels={voltage:'Voltage',torque:'Maximum torque',chuck:'Chuck size',speed:'No-load speed',impactRate:'Impact rate'};
-  return <div className="product-page-layout"><aside className="product-page-sidebar"><label>Search categories<input type="search" value={search} onChange={event=>setSearch(event.target.value)} placeholder="Product category"/></label><h2>Product Category</h2><ul>{categories.filter(category=>category.toLowerCase().includes(search.toLowerCase())).map(category=><li key={category}><a aria-current={category===product.category?'true':undefined} href={productCategoryPath(category)}>{category}<span>{products.filter(item=>item.category===category).length}</span></a></li>)}</ul><h2>Related Products</h2><div className="product-side-related">{related.map(item=><a key={item.id} href={'/product/'+item.id+'/'}><img src={item.image} alt="" loading="lazy"/><span>{item.name}</span></a>)}</div><div className="product-side-contact"><h3>Contact Us</h3><p>Discuss your model, quantity and destination with Locanex Power Tools.</p><a href="#product-enquiry">Prepare an enquiry →</a></div></aside>
+  return <div className="product-page-layout"><aside className="product-page-sidebar"><label>Search categories<input type="search" value={search} onChange={event=>setSearch(event.target.value)} placeholder="Product category"/></label><h2>Product Category</h2><ul>{categories.filter(category=>category.toLowerCase().includes(search.toLowerCase())).map(category=><li key={category}><a aria-current={category===product.category?'true':undefined} href={productCategoryPath(category)}>{category}<span>{products.filter(item=>item.category===category).length}</span></a></li>)}</ul><h2>Related Products</h2><div className="product-side-related">{related.slice(0,2).map(item=><a key={item.id} href={'/product/'+item.id+'/'}><img src={item.image} alt="" loading="lazy"/><span>{productLabel(item)}</span></a>)}</div><div className="product-side-contact"><h3>Contact Us</h3><p>Discuss your model, quantity and destination with Locanex Power Tools.</p><a href="#product-enquiry">Prepare an enquiry →</a></div></aside>
     <div className="product-page-content"><ProductDetail product={product} fullPage/>
-      <section className="product-specifications"><h2>Product specifications</h2><table><tbody>{Object.entries(labels).filter(([key])=>product[key]).map(([key,label])=><tr key={key}><th scope="row">{label}</th><td>{product[key]}</td></tr>)}</tbody></table><p>Confirm the required battery, charger, accessories and packaging when requesting a quotation.</p></section>
-      <nav className="product-adjacent" aria-label="Adjacent products">{products[index-1] && <a href={'/product/'+products[index-1].id+'/'}>PREV: {products[index-1].name}</a>}{products[index+1] && <a href={'/product/'+products[index+1].id+'/'}>NEXT: {products[index+1].name}</a>}</nav>
+      <section className="product-specifications"><h2>Product specifications</h2><table><tbody>{Object.entries(labels).filter(([key])=>product[key]).map(([key,label])=><tr key={key}><th scope="row">{label}</th><td>{product[key]}</td></tr>)}</tbody></table>{product.imageStatus?.startsWith('AI') && <p>Product image is an illustration. Please confirm finishes and included accessories before ordering.</p>}<p>Confirm the required battery, charger, accessories and packaging when requesting a quotation.</p></section>
+      <nav className="product-adjacent" aria-label="Adjacent products">{products[index-1] && <a href={'/product/'+products[index-1].id+'/'}>PREV: {productLabel(products[index-1])}</a>}{products[index+1] && <a href={'/product/'+products[index+1].id+'/'}>NEXT: {productLabel(products[index+1])}</a>}</nav>
       <section className="product-company"><img src={site.video.poster} alt="Locanex Power Tools workshop" loading="lazy"/><div><em>About Us</em><h2>Locanex Power Tools</h2><p>Explore our workshop and the cordless power tool range. Contact us to confirm the details for your next order.</p><More href="/about/">About Locanex Power Tools</More></div></section>
       {site.certificates.length>0 && <section className="product-document-section"><h2>Certificates</h2><CertificateGallery/></section>}
       {site.news.length>0 && <News items={site.news.slice(0,3)}/>}
-      <section id="product-enquiry" className="product-enquiry"><h2>Message Feedback</h2><p>Enquiry for {product.name}</p><Form expanded company productName={product.name}/></section>
-      <section className="product-related"><h2>Related products</h2><div>{related.map(item=><a key={item.id} href={'/product/'+item.id+'/'}><img src={item.image} alt={item.imageAlt||item.name} loading="lazy"/><h3>{item.name}</h3><span>View product →</span></a>)}</div></section>
+      <section id="product-enquiry" className="product-enquiry"><h2>Message Feedback</h2><p>Enquiry for {productLabel(product)}</p><Form expanded company productName={productLabel(product)}/></section>
+      <section className="product-related"><h2>Related products</h2><div>{related.map(item=><a key={item.id} href={'/product/'+item.id+'/'}><img src={item.image} alt={item.imageAlt||item.name} loading="lazy"/><h3>{productLabel(item)}</h3><span>View product →</span></a>)}</div></section>
     </div>
   </div>;
 }
@@ -639,9 +637,8 @@ export function ProductDetail({ product,fullPage=false }) {
   const [galleryPaused,setGalleryPaused]=useState(false);
   const zoomTrigger = useRef(null);
   const closeGallery=()=>{setZoom(false);setGalleryVersion(value=>value+1);requestAnimationFrame(()=>zoomTrigger.current?.focus());};
-  const labels = {voltage:'Voltage',torque:'Maximum torque',chuck:'Chuck size',speed:'No-load speed',impactRate:'Impact rate'};
   return <section className="detail"><div className="product-gallery">
-    <SlidingRail key={galleryVersion} initialPaused={galleryPaused} onPauseChange={setGalleryPaused} initialIndex={selected} items={pictures.map((src,index)=>({src,index}))} label="product images" className="product-image-rail" slidesToShow={1} breakpoint={1000} pausedOverride={zoom} arrows verticalNavigation navigationLabel={pictures.length>1 ? item=><img src={item.src} alt={'View product image '+(item.index+1)}/> : undefined} render={(item,active)=><button ref={active?zoomTrigger:undefined} className="product-zoom" onClick={()=>{select(item.index);setZoom(true);}} aria-label={'Enlarge '+product.name}><img src={item.src} alt={product.name}/><span>View larger +</span></button>}/>
+    <SlidingRail key={galleryVersion} initialPaused={galleryPaused} onPauseChange={setGalleryPaused} initialIndex={selected} items={pictures.map((src,index)=>({src,index}))} label="product images" className="product-image-rail" slidesToShow={1} breakpoint={1000} pausedOverride={zoom} arrows verticalNavigation navigationLabel={pictures.length>1 ? item=><img src={item.src} alt={'View product image '+(item.index+1)}/> : undefined} render={(item,active)=><button ref={active?zoomTrigger:undefined} className="product-zoom" onClick={()=>{select(item.index);setZoom(true);}} aria-label={'Enlarge '+product.name}><img src={item.src} alt={product.imageAlt || product.name}/><span>View larger +</span></button>}/>
     </div><div className="product-summary"><em>{product.category}</em><h2>{product.name}</h2>{fullPage ? <><p>{product.description || `${product.name} from Locanex Power Tools. Review the specifications below and tell us the quantity and configuration you require.`}</p><ul>{Object.entries(labels).filter(([key])=>product[key]).slice(0,3).map(([key,label])=><li key={key}>{label}: {product[key]}</li>)}</ul></> : <dl>{Object.entries(labels).filter(([key]) => product[key]).map(([key,label]) => <React.Fragment key={key}><dt>{label}</dt><dd>{product[key]}</dd></React.Fragment>)}</dl>}<More href={fullPage?'#product-enquiry':'/contact/?product=' + encodeURIComponent(product.name)}>ENQUIRE NOW</More></div>
     {zoom && <Modal title={product.name + ' enlarged image'} returnFocus={zoomTrigger} close={closeGallery} onKeyDown={event => {if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();select(value => (value+(event.key==='ArrowLeft'?pictures.length-1:1))%pictures.length);}}}><div className="product-lightbox"><ZoomableImage key={pictures[selected]} src={pictures[selected]} alt={product.name}/>{pictures.length > 1 && <div className="gallery-controls"><button aria-label="Previous image" onClick={() => select((selected+pictures.length-1)%pictures.length)}>←</button><span>{selected+1} / {pictures.length}</span><button aria-label="Next image" onClick={() => select((selected+1)%pictures.length)}>→</button></div>}</div></Modal>}
   </section>;
@@ -666,7 +663,7 @@ function FactoryPage() {
 function OemPage() {
   return <main className="interior oem-page"><PageTitle>OEM &amp; ODM</PageTitle>
     <div className="oem-body">
-      <div className="oem-product-banner" aria-label="Locanex Power Tools cordless product range">{products.map(product => <a key={product.id} href={'/product/'+product.id+'/'}><img src={product.image} alt={product.name}/></a>)}</div>
+      <div className="oem-product-banner" aria-label="Locanex Power Tools cordless product range">{featured.map(product => <a key={product.id} href={'/product/'+product.id+'/'}><img src={product.image} alt={product.name}/></a>)}</div>
       <section className="oem-intro reveal"><em>OEM &amp; ODM</em><h2>{oemContent.title}</h2><p>{oemContent.intro}</p></section>
       <section className="oem-capabilities"><div className="oem-heading reveal"><em>Customized</em><h2>Customization capability</h2></div>
         {oemContent.sections.map((section,index) => {
@@ -789,7 +786,7 @@ function Interior() {
   return (
     <main className="interior">
       <PageTitle>
-          {p?.name ||
+          {(p && productLabel(p)) ||
             (path.includes("product")
               ? "Products"
               : path.includes("contact")

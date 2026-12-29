@@ -21,7 +21,7 @@
   {
     "id": "cordless-impact-drill-21v-50nm",
     "name": "21V Cordless Impact Drill",
-    "category": "Cordless Drills",
+    "category": "Impact Drills",
     "voltage": "21V",
     "torque": "50 N·m",
     "chuck": "10 mm",
@@ -55,5 +55,207 @@
     "imageStatus": "generated cutout; catalogue mapping verified",
     "image": "/media/wrench550-clear-v3.png",
     "imageAlt": "21V Brushless Impact Wrench — yellow and black tool"
+  },
+  {
+    "id": "dpx-rw12-1",
+    "name": "12V Ratchet Wrench",
+    "manufacturerModel": "DPX-RW12.1",
+    "category": "Ratchet Wrenches",
+    "voltage": "12V (MAX)",
+    "torque": "70 N·m",
+    "drive": "3/8 in",
+    "rotationSpeed": "0–200 rpm",
+    "description": "The 3/8-inch drive sits at a right angle to the slim body. A built-in indicator shows the remaining battery level.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 2,
+      "position": "top"
+    },
+    "image": "/media/dpx-rw12-1.webp",
+    "imageAlt": "12V Ratchet Wrench — DPX-RW12.1",
+    "imageStatus": "AI illustration based on catalogue photo"
+  },
+  {
+    "id": "dpx-biw12-1",
+    "name": "12V Impact Wrench",
+    "manufacturerModel": "DPX-BIW12.1",
+    "category": "Impact Wrenches",
+    "voltage": "12V (MAX)",
+    "torque": "180 N·m",
+    "speed": "0–1200 / 0–3300 rpm",
+    "impactRate": "0–1600 / 0–4000 ipm",
+    "description": "The four modes include low speed, high speed, plasterboard and sheet iron. Three lights around the drive illuminate the fastener.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 2,
+      "position": "middle"
+    },
+    "image": "/media/dpx-biw12-1.webp",
+    "imageAlt": "12V Impact Wrench — DPX-BIW12.1",
+    "imageStatus": "AI illustration based on catalogue photo"
+  },
+  {
+    "id": "dpx-sd12-2",
+    "name": "12V Impact Screwdriver",
+    "manufacturerModel": "DPX-SD12.2",
+    "category": "Impact Screwdrivers",
+    "voltage": "12V (MAX)",
+    "torque": "180 N·m",
+    "speed": "0–1200 / 0–3300 rpm",
+    "impactRate": "0–1600 / 0–4000 ipm",
+    "description": "Choose between two speed settings or dedicated modes for plasterboard and sheet iron. The driver delivers up to 4,000 impacts per minute.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 2,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-sd12-2.webp",
+    "imageAlt": "12V Impact Screwdriver — DPX-SD12.2",
+    "imageStatus": "AI illustration based on catalogue photo"
+  },
+  {
+    "id": "dpx-bid12-1",
+    "name": "12V Impact Drill",
+    "manufacturerModel": "DPX-BID12.1",
+    "category": "Impact Drills",
+    "voltage": "12V (MAX)",
+    "speed": "0–400 / 0–1450 rpm",
+    "chuck": "1–10 mm",
+    "torqueSettings": "20+3",
+    "torque": "45 N·m",
+    "impactRate": "0–6000 / 0–21750 ipm",
+    "description": "A two-speed gearbox, built-in work light and battery indicator are paired with a 1–10 mm chuck.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 3,
+      "position": "top"
+    },
+    "image": "/media/dpx-bid12-1.webp",
+    "imageAlt": "12V Impact Drill — DPX-BID12.1",
+    "imageStatus": "AI illustration based on catalogue photo"
+  },
+  {
+    "id": "dpx-bid12-2",
+    "name": "12V Impact Drill",
+    "manufacturerModel": "DPX-BID12.2",
+    "category": "Impact Drills",
+    "voltage": "12V (MAX)",
+    "speed": "0–400 / 0–1450 rpm",
+    "chuck": "1–10 mm",
+    "torqueSettings": "20+3",
+    "torque": "45 N·m",
+    "impactRate": "0–6000 / 0–21750 ipm",
+    "description": "A textured chuck with a red band distinguishes this model. The drill has two mechanical gears, a work light and an electronic brake.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 3,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bid12-2.webp",
+    "imageAlt": "12V Impact Drill — DPX-BID12.2",
+    "imageStatus": "AI illustration based on catalogue photo"
+  },
+  {
+    "id": "dpx-bid12-3",
+    "name": "12V Impact Drill",
+    "manufacturerModel": "DPX-BID12.3",
+    "category": "Impact Drills",
+    "voltage": "12V (MAX)",
+    "speed": "0–400 / 0–1450 rpm",
+    "chuck": "1–10 mm",
+    "torqueSettings": "20+3",
+    "torque": "45 N·m",
+    "impactRate": "0–6000 / 0–21750 ipm",
+    "description": "This model pairs a slide-on battery base with a two-speed gearbox, spindle lock and built-in work light.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 3,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-bid12-3.webp",
+    "imageAlt": "12V Impact Drill — DPX-BID12.3",
+    "imageStatus": "AI illustration based on catalogue photo"
+  },
+  {
+    "id": "dpx-bid12-5",
+    "name": "12V Impact Drill",
+    "manufacturerModel": "DPX-BID12.5",
+    "category": "Impact Drills",
+    "voltage": "12V (MAX)",
+    "speed": "0–400 / 0–1450 rpm",
+    "chuck": "1–10 mm",
+    "torqueSettings": "20+3",
+    "torque": "50 N·m",
+    "impactRate": "0–6000 / 0–21750 ipm",
+    "description": "The red-banded chuck takes bits from 1 to 10 mm. Two mechanical gears and 20+3 settings give control over speed and torque.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 4,
+      "position": "top"
+    },
+    "image": "/media/dpx-bid12-5.webp",
+    "imageAlt": "12V Impact Drill — DPX-BID12.5",
+    "imageStatus": "AI illustration based on catalogue photo"
+  },
+  {
+    "id": "dpx-bid12-6",
+    "name": "12V Impact Drill",
+    "manufacturerModel": "DPX-BID12.6",
+    "category": "Impact Drills",
+    "voltage": "12V (MAX)",
+    "speed": "0–400 / 0–1450 rpm",
+    "chuck": "1–10 mm",
+    "torqueSettings": "20+3",
+    "torque": "50 N·m",
+    "impactRate": "0–6000 / 0–21750 ipm",
+    "description": "A black ribbed chuck and slide-on battery base distinguish this 50 N·m model. The drill includes a spindle lock and electronic brake.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 4,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bid12-6.webp",
+    "imageAlt": "12V Impact Drill — DPX-BID12.6",
+    "imageStatus": "AI illustration based on catalogue photo"
+  },
+  {
+    "id": "dpx-cd12-1",
+    "name": "12V Cordless Drill",
+    "manufacturerModel": "DPX-CD12.1",
+    "category": "Cordless Drills",
+    "voltage": "12V (MAX)",
+    "speed": "0–400 / 0–1450 rpm",
+    "chuck": "1–10 mm",
+    "torqueSettings": "17+1",
+    "torque": "25 N·m",
+    "description": "The two-speed gearbox offers up to 400 rpm in low gear and 1,450 rpm in high gear. A built-in light illuminates the work area.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 4,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-cd12-1.webp",
+    "imageAlt": "12V Cordless Drill — DPX-CD12.1",
+    "imageStatus": "AI illustration based on catalogue photo"
+  },
+  {
+    "id": "dpx-cd12-2",
+    "name": "12V Cordless Drill",
+    "manufacturerModel": "DPX-CD12.2",
+    "category": "Cordless Drills",
+    "voltage": "12V (MAX)",
+    "speed": "0–400 / 0–1450 rpm",
+    "chuck": "1–10 mm",
+    "torqueSettings": "17+1",
+    "torque": "25 N·m",
+    "description": "This model has a contoured grip, a 1–10 mm chuck and 17+1 torque settings. It includes a spindle lock and electronic brake.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 5,
+      "position": "top"
+    },
+    "image": "/media/dpx-cd12-2.webp",
+    "imageAlt": "12V Cordless Drill — DPX-CD12.2",
+    "imageStatus": "AI illustration based on catalogue photo"
   }
 ]

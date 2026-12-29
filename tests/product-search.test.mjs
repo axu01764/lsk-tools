@@ -9,7 +9,19 @@ test('torque searches accept catalogue punctuation and compact units',()=>{
   }
 });
 test('search requires all words and ignores provenance paths',()=>{
-  assert.equal(products.filter(item=>matchesProduct(item,'12V wrench')).length,0);
+  assert.ok(products.filter(item=>matchesProduct(item,'12V wrench')).length>=2);
   assert.equal(products.filter(item=>matchesProduct(item,'reference')).length,0);
-  assert.equal(products.filter(item=>matchesProduct(item,'')).length,3);
+  assert.equal(products.filter(item=>matchesProduct(item,'')).length,products.length);
+});
+
+test('catalogue models have unique IDs and are individually searchable',()=>{
+  const models=products.filter(p=>p.manufacturerModel);
+  assert.ok(models.length>=10);
+  assert.equal(new Set(models.map(p=>p.manufacturerModel)).size,models.length);
+  for(const p of models){
+    assert.ok(matchesProduct(p,p.manufacturerModel.toLowerCase()));
+    assert.ok(p.source.page && p.source.position && p.category && p.image);
+  }
+  assert.deepEqual(products.filter(p=>matchesProduct(p,'DPX-BID12.5 50 Nm')).map(p=>p.id),['dpx-bid12-5']);
+  assert.equal(products.some(p=>matchesProduct(p,'DPX-CD12.1 50 Nm')),false);
 });
