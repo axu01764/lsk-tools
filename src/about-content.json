@@ -1,7 +1,7 @@
 {
   "title": "Power tools for your next project",
   "intro": [
-    "Explore the Locanex Power Tools range of cordless drills and impact wrenches. Start with your application, compare the catalogue specifications and tell us which models you need.",
+    "Explore the Locanex Power Tools range of drills, wrenches, grinders, outdoor tools and accessories. Start with your application, compare the catalogue specifications and tell us which models you need.",
     "Our product catalogue and workshop video give you a closer look at the tools. For an order enquiry, include the model, quantity, destination and any packaging or documentation requirements so that the details can be confirmed."
   ],
   "image": "/media/factory-gallery/frame-20.jpg",
@@ -10,7 +10,7 @@
   "videoHeading": "A closer look at our workshop",
   "videoText": "Watch the Locanex Power Tools factory video, then explore the product range and discuss your requirements with us.",
   "services": [
-    {"icon":"⚙","title":"Product selection","text":"Compare cordless drills and impact wrenches by voltage, torque and intended application.","href":"/product/"},
+    {"icon":"⚙","title":"Product selection","text":"Compare drills, wrenches, grinders, outdoor tools and accessories by voltage, torque and intended application.","href":"/product/"},
     {"icon":"◇","title":"Catalogue specifications","text":"Review model details from the product catalogue before preparing your enquiry.","href":"/product/"},
     {"icon":"▦","title":"Workshop view","text":"See the workshop and tools in our factory video and image gallery.","href":"/factory/"},
     {"icon":"◎","title":"Order requirements","text":"Include your preferred model, order quantity and destination when requesting a quotation.","href":"/contact/"},

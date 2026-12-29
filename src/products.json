@@ -16,7 +16,8 @@
     "manufacturerModel": null,
     "imageStatus": "generated cutout; catalogue mapping verified",
     "image": "/media/compact12-clear-v3.png",
-    "imageAlt": "12V Cordless Drill — yellow and black tool"
+    "imageAlt": "12V Cordless Drill — yellow and black tool",
+    "supply": "cordless"
   },
   {
     "id": "cordless-impact-drill-21v-50nm",
@@ -35,7 +36,8 @@
     "manufacturerModel": null,
     "imageStatus": "generated cutout; catalogue mapping verified",
     "image": "/media/impact21-clear-v3.png",
-    "imageAlt": "21V Cordless Impact Drill — yellow and black tool"
+    "imageAlt": "21V Cordless Impact Drill — yellow and black tool",
+    "supply": "cordless"
   },
   {
     "id": "brushless-wrench-21v-550nm",
@@ -54,7 +56,8 @@
     "manufacturerModel": null,
     "imageStatus": "generated cutout; catalogue mapping verified",
     "image": "/media/wrench550-clear-v3.png",
-    "imageAlt": "21V Brushless Impact Wrench — yellow and black tool"
+    "imageAlt": "21V Brushless Impact Wrench — yellow and black tool",
+    "supply": "cordless"
   },
   {
     "id": "dpx-rw12-1",
@@ -73,7 +76,11 @@
     },
     "image": "/media/dpx-rw12-1.webp",
     "imageAlt": "12V Ratchet Wrench — DPX-RW12.1",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "details": {
+      "Battery indicator": "Yes"
+    }
   },
   {
     "id": "dpx-biw12-1",
@@ -92,7 +99,8 @@
     },
     "image": "/media/dpx-biw12-1.webp",
     "imageAlt": "12V Impact Wrench — DPX-BIW12.1",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
   },
   {
     "id": "dpx-sd12-2",
@@ -111,7 +119,8 @@
     },
     "image": "/media/dpx-sd12-2.webp",
     "imageAlt": "12V Impact Screwdriver — DPX-SD12.2",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
   },
   {
     "id": "dpx-bid12-1",
@@ -132,7 +141,8 @@
     },
     "image": "/media/dpx-bid12-1.webp",
     "imageAlt": "12V Impact Drill — DPX-BID12.1",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
   },
   {
     "id": "dpx-bid12-2",
@@ -153,7 +163,8 @@
     },
     "image": "/media/dpx-bid12-2.webp",
     "imageAlt": "12V Impact Drill — DPX-BID12.2",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
   },
   {
     "id": "dpx-bid12-3",
@@ -174,7 +185,8 @@
     },
     "image": "/media/dpx-bid12-3.webp",
     "imageAlt": "12V Impact Drill — DPX-BID12.3",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
   },
   {
     "id": "dpx-bid12-5",
@@ -195,7 +207,8 @@
     },
     "image": "/media/dpx-bid12-5.webp",
     "imageAlt": "12V Impact Drill — DPX-BID12.5",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
   },
   {
     "id": "dpx-bid12-6",
@@ -216,7 +229,8 @@
     },
     "image": "/media/dpx-bid12-6.webp",
     "imageAlt": "12V Impact Drill — DPX-BID12.6",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
   },
   {
     "id": "dpx-cd12-1",
@@ -236,7 +250,8 @@
     },
     "image": "/media/dpx-cd12-1.webp",
     "imageAlt": "12V Cordless Drill — DPX-CD12.1",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
   },
   {
     "id": "dpx-cd12-2",
@@ -248,7 +263,7 @@
     "chuck": "1–10 mm",
     "torqueSettings": "17+1",
     "torque": "25 N·m",
-    "description": "This model has a contoured grip, a 1–10 mm chuck and 17+1 torque settings. It includes a spindle lock and electronic brake.",
+    "description": "Choose between low gear for fastening and high gear for drilling. The 1–10 mm chuck and 17+1 settings support both tasks.",
     "source": {
       "file": "Professional Power Tools Catalog.pdf",
       "page": 5,
@@ -256,6 +271,2495 @@
     },
     "image": "/media/dpx-cd12-2.webp",
     "imageAlt": "12V Cordless Drill — DPX-CD12.2",
-    "imageStatus": "AI illustration based on catalogue photo"
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
+  },
+  {
+    "id": "dpx-cd12-3",
+    "name": "12V Cordless Drill",
+    "manufacturerModel": "DPX-CD12.3",
+    "category": "Cordless Drills",
+    "voltage": "12V (MAX)",
+    "torque": "25 N·m",
+    "speed": "0–400 / 0–1450 rpm",
+    "torqueSettings": "17+1",
+    "chuck": "1–10 mm",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 5,
+      "position": "middle"
+    },
+    "image": "/media/dpx-cd12-3.webp",
+    "imageAlt": "12V Cordless Drill — DPX-CD12.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Choose between low gear for fastening and high gear for drilling. The 1–10 mm chuck and 17+1 settings support both tasks."
+  },
+  {
+    "id": "dpx-cd12-4",
+    "name": "12V Cordless Drill",
+    "manufacturerModel": "DPX-CD12.4",
+    "category": "Cordless Drills",
+    "voltage": "12V (MAX)",
+    "torque": "25 N·m",
+    "speed": "0–400 / 0–1450 rpm",
+    "torqueSettings": "17+1",
+    "chuck": "1–10 mm",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 5,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-cd12-4.webp",
+    "imageAlt": "12V Cordless Drill — DPX-CD12.4",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Choose between low gear for fastening and high gear for drilling. The 1–10 mm chuck and 17+1 settings support both tasks."
+  },
+  {
+    "id": "dpx-bid16-1",
+    "name": "16V Impact Drill",
+    "manufacturerModel": "DPX-BID16.1",
+    "category": "Impact Drills",
+    "voltage": "16V (MAX)",
+    "torque": "60 N·m",
+    "speed": "0–400 / 0–1450 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1–10 mm, metal",
+    "impactRate": "0–6000 / 0–21750 ipm",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 6,
+      "position": "top"
+    },
+    "image": "/media/dpx-bid16-1.webp",
+    "imageAlt": "16V Impact Drill — DPX-BID16.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The two-speed gearbox reaches 1,450 rpm. The metal chuck accepts bits from 1 to 10 mm."
+  },
+  {
+    "id": "dpx-bid18-1",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.1",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "50 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1–10 mm",
+    "impactRate": "0–6750 / 0–21750 ipm",
+    "details": {
+      "Motor": "38/20 brushless",
+      "Drilling capacity": "Steel 10 mm / wood 32 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 6,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bid18-1.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 1–10 mm chuck accepts a range of bit sizes. Two speed ranges and 20+3 settings let you adjust the drill for fastening or impact drilling."
+  },
+  {
+    "id": "dpx-bid18-2",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.2",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "50 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1–10 mm",
+    "impactRate": "0–6750 / 0–21750 ipm",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 6,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-bid18-2.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 1–10 mm chuck accepts a range of bit sizes. Two speed ranges and 20+3 settings let you adjust the drill for fastening or impact drilling."
+  },
+  {
+    "id": "dpx-bid18-3",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.3",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "50 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1–10 mm",
+    "impactRate": "0–6750 / 0–21750 ipm",
+    "details": {
+      "Motor": "38/20 brushless",
+      "Drilling capacity": "Steel 10 mm / wood 32 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 7,
+      "position": "top"
+    },
+    "image": "/media/dpx-bid18-3.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 1–10 mm chuck accepts a range of bit sizes. Two speed ranges and 20+3 settings let you adjust the drill for fastening or impact drilling."
+  },
+  {
+    "id": "dpx-bid18-4",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.4",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "50 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1–10 mm",
+    "impactRate": "0–6750 / 0–21750 ipm",
+    "details": {
+      "Motor": "38/20 brushless",
+      "Drilling capacity": "Steel 10 mm / wood 32 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 7,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bid18-4.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.4",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 1–10 mm chuck accepts a range of bit sizes. Two speed ranges and 20+3 settings let you adjust the drill for fastening or impact drilling."
+  },
+  {
+    "id": "dpx-bid18-5",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.5",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "50 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1–10 mm",
+    "impactRate": "0–6750 / 0–21750 ipm",
+    "details": {
+      "Motor": "38/20 brushless",
+      "Drilling capacity": "Steel 10 mm / wood 32 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 7,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-bid18-5.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.5",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 1–10 mm chuck accepts a range of bit sizes. Two speed ranges and 20+3 settings let you adjust the drill for fastening or impact drilling."
+  },
+  {
+    "id": "dpx-bid18-6",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.6",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "60 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1–10 mm",
+    "impactRate": "0–6750 / 0–21750 ipm",
+    "details": {
+      "Motor": "48/15 brushless",
+      "Drilling capacity": "Steel 10 mm / wood 32 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 8,
+      "position": "top"
+    },
+    "image": "/media/dpx-bid18-6.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.6",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 1–10 mm chuck accepts a range of bit sizes. Two speed ranges and 20+3 settings let you adjust the drill for fastening or impact drilling."
+  },
+  {
+    "id": "dpx-bid18-11",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.11",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "95 N·m",
+    "speed": "0–450 / 0–1750 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1.5–13 mm",
+    "impactRate": "0–6750 / 0–26250 ipm",
+    "details": {
+      "Motor": "48/20 brushless",
+      "Drilling capacity": "Steel 13 mm / wood 36 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 8,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bid18-11.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.11",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 1.5–13 mm chuck accepts a range of bit sizes. Two speed ranges and 20+3 settings let you adjust the drill for fastening or impact drilling."
+  },
+  {
+    "id": "dpx-bid18-12",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.12",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "95 N·m",
+    "speed": "0–450 / 0–1750 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1.5–13 mm",
+    "impactRate": "0–6750 / 0–26250 ipm",
+    "details": {
+      "Motor": "48/20 brushless",
+      "Drilling capacity": "Steel 13 mm / wood 36 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 8,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-bid18-12.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.12",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 1.5–13 mm chuck accepts a range of bit sizes. Two speed ranges and 20+3 settings let you adjust the drill for fastening or impact drilling."
+  },
+  {
+    "id": "dpx-bid18-13",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.13",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "95 N·m",
+    "speed": "0–450 / 0–1750 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1.5–13 mm",
+    "impactRate": "0–6750 / 0–26250 ipm",
+    "details": {
+      "Motor": "48/20 brushless",
+      "Drilling capacity": "Steel 13 mm / wood 36 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 9,
+      "position": "top"
+    },
+    "image": "/media/dpx-bid18-13.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.13",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 1.5–13 mm chuck accepts a range of bit sizes. Two speed ranges and 20+3 settings let you adjust the drill for fastening or impact drilling."
+  },
+  {
+    "id": "dpx-bid18-15",
+    "name": "20V Impact Drill",
+    "manufacturerModel": "DPX-BID18.15",
+    "category": "Impact Drills",
+    "voltage": "20V (MAX)",
+    "torque": "180 N·m",
+    "speed": "0–550 / 0–1800 rpm",
+    "torqueSettings": "20+3",
+    "chuck": "1.5–13 mm, alloy",
+    "impactRate": "0–8250 / 0–27000 ipm",
+    "description": "An alloy chuck accepts bits from 1.5 to 13 mm. Two speed ranges reach 550 and 1,800 rpm.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 9,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bid18-15.webp",
+    "imageAlt": "20V Impact Drill — DPX-BID18.15",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "details": {
+      "Chuck material": "Alloy",
+      "Control features": "Gyroscope, anti-kickback and drop shutoff"
+    }
+  },
+  {
+    "id": "dpx-cd18-1",
+    "name": "20V Cordless Drill",
+    "manufacturerModel": "DPX-CD18.1",
+    "category": "Cordless Drills",
+    "voltage": "20V (MAX)",
+    "torque": "30 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "17+1",
+    "chuck": "1–10 mm",
+    "details": {
+      "Motor": "550 brushed",
+      "Drilling capacity": "Steel 10 mm / wood 20 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 9,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-cd18-1.webp",
+    "imageAlt": "20V Cordless Drill — DPX-CD18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Choose between low gear for fastening and high gear for drilling. The 1–10 mm chuck and 17+1 settings support both tasks."
+  },
+  {
+    "id": "dpx-cd18-2",
+    "name": "20V Cordless Drill",
+    "manufacturerModel": "DPX-CD18.2",
+    "category": "Cordless Drills",
+    "voltage": "20V (MAX)",
+    "torque": "30 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "17+1",
+    "chuck": "1–10 mm",
+    "details": {
+      "Motor": "550 brushed",
+      "Drilling capacity": "Steel 10 mm / wood 20 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 10,
+      "position": "top"
+    },
+    "image": "/media/dpx-cd18-2.webp",
+    "imageAlt": "20V Cordless Drill — DPX-CD18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Choose between low gear for fastening and high gear for drilling. The 1–10 mm chuck and 17+1 settings support both tasks."
+  },
+  {
+    "id": "dpx-cd18-3",
+    "name": "20V Cordless Drill",
+    "manufacturerModel": "DPX-CD18.3",
+    "category": "Cordless Drills",
+    "voltage": "20V (MAX)",
+    "torque": "30 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "17+1",
+    "chuck": "1–10 mm",
+    "details": {
+      "Motor": "550 brushed",
+      "Drilling capacity": "Steel 10 mm / wood 20 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 10,
+      "position": "middle"
+    },
+    "image": "/media/dpx-cd18-3.webp",
+    "imageAlt": "20V Cordless Drill — DPX-CD18.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Choose between low gear for fastening and high gear for drilling. The 1–10 mm chuck and 17+1 settings support both tasks."
+  },
+  {
+    "id": "dpx-cd18-4",
+    "name": "20V Cordless Drill",
+    "manufacturerModel": "DPX-CD18.4",
+    "category": "Cordless Drills",
+    "voltage": "20V (MAX)",
+    "torque": "30 N·m",
+    "speed": "0–450 / 0–1450 rpm",
+    "torqueSettings": "17+1",
+    "chuck": "1–10 mm",
+    "details": {
+      "Motor": "550 brushed",
+      "Drilling capacity": "Steel 10 mm / wood 20 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 10,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-cd18-4.webp",
+    "imageAlt": "20V Cordless Drill — DPX-CD18.4",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Choose between low gear for fastening and high gear for drilling. The 1–10 mm chuck and 17+1 settings support both tasks."
+  },
+  {
+    "id": "dpx-biw18-1",
+    "name": "20V Impact Wrench",
+    "manufacturerModel": "DPX-BIW18.1",
+    "category": "Impact Wrenches",
+    "voltage": "20V (MAX)",
+    "torque": "300 N·m",
+    "speed": "0–1800 / 0–2250 / 0–3000 rpm",
+    "impactRate": "0–2250 / 0–2800 / 0–3700 ipm",
+    "drive": "1/2 in",
+    "details": {
+      "Motor": "48/15 brushless"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 11,
+      "position": "top"
+    },
+    "image": "/media/dpx-biw18-1.webp",
+    "imageAlt": "20V Impact Wrench — DPX-BIW18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 48/15 brushless motor delivers up to 300 N·m of torque. Drive size is 1/2 in."
+  },
+  {
+    "id": "dpx-biw18-2",
+    "name": "20V Impact Wrench",
+    "manufacturerModel": "DPX-BIW18.2",
+    "category": "Impact Wrenches",
+    "voltage": "20V (MAX)",
+    "torque": "320 N·m",
+    "speed": "0–1800 / 0–2250 / 0–3000 rpm",
+    "impactRate": "0–2250 / 0–2800 / 0–3700 ipm",
+    "drive": "1/2 in",
+    "details": {
+      "Motor": "48/15 brushless",
+      "Guard": "Anti-scald guard"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 11,
+      "position": "middle"
+    },
+    "image": "/media/dpx-biw18-2.webp",
+    "imageAlt": "20V Impact Wrench — DPX-BIW18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 48/15 brushless motor delivers up to 320 N·m of torque. Drive size is 1/2 in."
+  },
+  {
+    "id": "dpx-biw18-3",
+    "name": "20V Impact Wrench",
+    "manufacturerModel": "DPX-BIW18.3",
+    "category": "Impact Wrenches",
+    "voltage": "20V (MAX)",
+    "torque": "420 N·m",
+    "speed": "0–1800 / 0–2250 / 0–3000 rpm",
+    "impactRate": "0–2250 / 0–2800 / 0–3700 ipm",
+    "drive": "1/2 in",
+    "details": {
+      "Motor": "48/15 brushless",
+      "Battery mount": "Built-in shock absorption"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 11,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-biw18-3.webp",
+    "imageAlt": "20V Impact Wrench — DPX-BIW18.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 48/15 brushless motor delivers up to 420 N·m of torque. Drive size is 1/2 in."
+  },
+  {
+    "id": "dpx-biw18-4",
+    "name": "20V Impact Wrench",
+    "manufacturerModel": "DPX-BIW18.4",
+    "category": "Impact Wrenches",
+    "voltage": "20V (MAX)",
+    "torque": "650 N·m",
+    "speed": "0–1200 / 0–1600 / 0–2100 rpm",
+    "impactRate": "0–2600 ipm",
+    "drive": "1/2 in",
+    "details": {
+      "Motor": "50/20 brushless",
+      "Torque levels": 3,
+      "Battery mount": "Built-in shock absorption"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 12,
+      "position": "top"
+    },
+    "image": "/media/dpx-biw18-4.webp",
+    "imageAlt": "20V Impact Wrench — DPX-BIW18.4",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 50/20 brushless motor delivers up to 650 N·m of torque. Drive size is 1/2 in."
+  },
+  {
+    "id": "dpx-biw18-5",
+    "name": "20V Impact Wrench",
+    "manufacturerModel": "DPX-BIW18.5",
+    "category": "Impact Wrenches",
+    "voltage": "20V (MAX)",
+    "torque": "850 N·m",
+    "speed": "0–1800 / 0–2400 / 0–2900 rpm",
+    "impactRate": "0–3300 ipm",
+    "drive": "1/2 in",
+    "details": {
+      "Motor": "50/25 brushless"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 12,
+      "position": "middle"
+    },
+    "image": "/media/dpx-biw18-5.webp",
+    "imageAlt": "20V Impact Wrench — DPX-BIW18.5",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 50/25 brushless motor delivers up to 850 N·m of torque. Drive size is 1/2 in."
+  },
+  {
+    "id": "dpx-biw18-6",
+    "name": "20V Impact Wrench",
+    "manufacturerModel": "DPX-BIW18.6",
+    "category": "Impact Wrenches",
+    "voltage": "20V (MAX)",
+    "torque": "1350 N·m",
+    "speed": "0–1200 / 0–1400 / 0–1700 rpm",
+    "impactRate": "0–2000 ipm",
+    "drive": "3/4 or 1/2 in",
+    "details": {
+      "Motor": "50/25 brushless",
+      "Torque levels": 3,
+      "Battery mount": "Built-in shock absorption"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 12,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-biw18-6.webp",
+    "imageAlt": "20V Impact Wrench — DPX-BIW18.6",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 50/25 brushless motor delivers up to 1350 N·m of torque. Drive size is 3/4 or 1/2 in."
+  },
+  {
+    "id": "dpx-biw18-7",
+    "name": "20V Impact Wrench",
+    "manufacturerModel": "DPX-BIW18.7",
+    "category": "Impact Wrenches",
+    "voltage": "20V (MAX)",
+    "torque": "220 N·m",
+    "speed": "0–3000 rpm",
+    "impactRate": "0–3200 ipm",
+    "drive": "3/8 in",
+    "details": {
+      "Motor": "48/10 brushless"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 13,
+      "position": "top"
+    },
+    "image": "/media/dpx-biw18-7.webp",
+    "imageAlt": "20V Impact Wrench — DPX-BIW18.7",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 48/10 brushless motor delivers up to 220 N·m of torque. Drive size is 3/8 in."
+  },
+  {
+    "id": "dpx-biw18-8",
+    "name": "20V Impact Wrench",
+    "manufacturerModel": "DPX-BIW18.8",
+    "category": "Impact Wrenches",
+    "voltage": "20V (MAX)",
+    "torque": "520 N·m",
+    "speed": "0–3000 rpm",
+    "impactRate": "0–3200 ipm",
+    "drive": "1/2 in",
+    "details": {
+      "Motor": "50/20 brushless"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 13,
+      "position": "middle"
+    },
+    "image": "/media/dpx-biw18-8.webp",
+    "imageAlt": "20V Impact Wrench — DPX-BIW18.8",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 50/20 brushless motor delivers up to 520 N·m of torque. Drive size is 1/2 in."
+  },
+  {
+    "id": "dpx-sd18-1",
+    "name": "20V Impact Screwdriver",
+    "manufacturerModel": "DPX-SD18.1",
+    "category": "Impact Screwdrivers",
+    "voltage": "20V (MAX)",
+    "torque": "220 N·m",
+    "speed": "0–3000 rpm",
+    "impactRate": "0–3200 ipm",
+    "drive": "3/8 in",
+    "details": {
+      "Motor": "48/10 brushless"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 13,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-sd18-1.webp",
+    "imageAlt": "20V Impact Screwdriver — DPX-SD18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 48/10 brushless motor delivers up to 220 N·m through a 3/8-inch drive."
+  },
+  {
+    "id": "dpx-bag18-1",
+    "name": "20V Cordless Angle Grinder",
+    "manufacturerModel": "DPX-BAG18.1",
+    "category": "Angle Grinders",
+    "voltage": "20V (MAX)",
+    "speed": "5,000–9,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "48/35 brushless",
+      "Speed increment": "100 rpm",
+      "Controls": "Digital speed display and soft start",
+      "Options": "Gyroscope and anti-kickback"
+    },
+    "description": "Adjust the wheel speed in 100 rpm steps. A digital display shows the selected speed.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 14,
+      "position": "top"
+    },
+    "image": "/media/dpx-bag18-1.webp",
+    "imageAlt": "20V Cordless Angle Grinder — DPX-BAG18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
+  },
+  {
+    "id": "dpx-bag18-2",
+    "name": "20V Cordless Angle Grinder",
+    "manufacturerModel": "DPX-BAG18.2",
+    "category": "Angle Grinders",
+    "voltage": "20V (MAX)",
+    "speed": "5,000–9,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "48/35 brushless",
+      "Speed increment": "100 rpm",
+      "Controls": "Digital speed display and soft start",
+      "Options": "Gyroscope and anti-kickback"
+    },
+    "description": "Adjust the wheel speed in 100 rpm steps. A digital display shows the selected speed.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 14,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bag18-2.webp",
+    "imageAlt": "20V Cordless Angle Grinder — DPX-BAG18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
+  },
+  {
+    "id": "dpx-bag18-3",
+    "name": "20V Cordless Angle Grinder",
+    "manufacturerModel": "DPX-BAG18.3",
+    "category": "Angle Grinders",
+    "voltage": "20V (MAX)",
+    "speed": "5,000–9,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "48/35 brushless",
+      "Speed increment": "100 rpm",
+      "Controls": "Digital speed display and soft start",
+      "Options": "Gyroscope and anti-kickback"
+    },
+    "description": "Adjust the wheel speed in 100 rpm steps. A digital display shows the selected speed.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 14,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-bag18-3.webp",
+    "imageAlt": "20V Cordless Angle Grinder — DPX-BAG18.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
+  },
+  {
+    "id": "dpx-bag18-4",
+    "name": "20V Cordless Angle Grinder",
+    "manufacturerModel": "DPX-BAG18.4",
+    "category": "Angle Grinders",
+    "voltage": "20V (MAX)",
+    "speed": "5,000–9,000 rpm",
+    "discDiameter": "100 / 115 mm",
+    "details": {
+      "Motor": "48/25 brushless",
+      "Speed increment": "100 rpm",
+      "Controls": "Digital speed display and soft start",
+      "Options": "Gyroscope and anti-kickback",
+      "Additional wheel size": "125 mm subject to confirmation"
+    },
+    "description": "The slim grip houses a digital speed display. Please verify compatibility with 125 mm wheels before ordering.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 15,
+      "position": "top"
+    },
+    "image": "/media/dpx-bag18-4.webp",
+    "imageAlt": "20V Cordless Angle Grinder — DPX-BAG18.4",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
+  },
+  {
+    "id": "dpx-bag18-5",
+    "name": "20V Cordless Angle Grinder",
+    "manufacturerModel": "DPX-BAG18.5",
+    "category": "Angle Grinders",
+    "voltage": "20V (MAX)",
+    "speed": "5,000–9,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "50/30 brushless",
+      "Speed increment": "100 rpm",
+      "Controls": "Digital speed display and soft start",
+      "Options": "Gyroscope and anti-kickback"
+    },
+    "description": "Adjust the wheel speed in 100 rpm steps. A digital display shows the selected speed.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 15,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bag18-5.webp",
+    "imageAlt": "20V Cordless Angle Grinder — DPX-BAG18.5",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
+  },
+  {
+    "id": "dpx-js18-1",
+    "name": "20V Jigsaw",
+    "manufacturerModel": "DPX-JS18.1",
+    "category": "Saws",
+    "voltage": "20V (MAX)",
+    "power": "600 W",
+    "details": {
+      "Cutting capacity": "Wood 135 mm / steel 10 mm",
+      "Stroke length": "26 mm",
+      "Stroke rate": "500–3,000 per minute",
+      "Length": "249 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 15,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-js18-1.webp",
+    "imageAlt": "20V Jigsaw — DPX-JS18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The jigsaw has a 26 mm stroke and a variable stroke rate for cutting wood or steel."
+  },
+  {
+    "id": "dpx-cs18-1",
+    "name": "20V Circular Saw",
+    "manufacturerModel": "DPX-CS18.1",
+    "category": "Saws",
+    "voltage": "20V (MAX)",
+    "speed": "6,900 rpm",
+    "discDiameter": "125 mm",
+    "details": {
+      "Blade bore": "20 mm",
+      "Cutting depth": "40 mm at 90° / 29 mm at 45°",
+      "Bevel range": "0–45°"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 16,
+      "position": "top"
+    },
+    "image": "/media/dpx-cs18-1.webp",
+    "imageAlt": "20V Circular Saw — DPX-CS18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 125 mm circular blade tilts up to 45° for bevel cuts."
+  },
+  {
+    "id": "dpx-cs18-2",
+    "name": "20V Circular Saw",
+    "manufacturerModel": "DPX-CS18.2",
+    "category": "Saws",
+    "voltage": "20V (MAX)",
+    "speed": "7,000 rpm",
+    "discDiameter": "165 mm",
+    "details": {
+      "Cutting depth": "55 mm at 90° / 36 mm at 45°",
+      "Bevel range": "0–45°"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 16,
+      "position": "middle"
+    },
+    "image": "/media/dpx-cs18-2.webp",
+    "imageAlt": "20V Circular Saw — DPX-CS18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 165 mm circular blade tilts up to 45° for bevel cuts."
+  },
+  {
+    "id": "dpx-rh18-1",
+    "name": "20V Rotary Hammer",
+    "manufacturerModel": "DPX-RH18.1",
+    "category": "Rotary Hammers",
+    "voltage": "20V (MAX)",
+    "speed": "0–900 rpm",
+    "impactRate": "0–5000 ipm",
+    "details": {
+      "Motor": "650 brushed",
+      "Impact energy": "1.2 J",
+      "Drilling capacity": "Concrete 12 mm / wood 20 mm / steel 10 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 16,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-rh18-1.webp",
+    "imageAlt": "20V Rotary Hammer — DPX-RH18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "This rotary hammer delivers 1.2 J per blow. Maximum drilling capacity varies by material."
+  },
+  {
+    "id": "dpx-brh18-1",
+    "name": "20V Rotary Hammer",
+    "manufacturerModel": "DPX-BRH18.1",
+    "category": "Rotary Hammers",
+    "voltage": "20V (MAX)",
+    "speed": "0–1400 rpm",
+    "impactRate": "0–4700 ipm",
+    "details": {
+      "Motor": "48/20 brushless",
+      "Impact energy": "2.0 J",
+      "Drilling capacity": "Concrete 22 mm / wood 28 mm / steel 13 mm",
+      "Optimum range": "6–12 mm (max. 16 mm)"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 17,
+      "position": "top"
+    },
+    "image": "/media/dpx-brh18-1.webp",
+    "imageAlt": "20V Rotary Hammer — DPX-BRH18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "This rotary hammer delivers 2.0 J per blow. Maximum drilling capacity varies by material."
+  },
+  {
+    "id": "dpx-brh18-2",
+    "name": "20V Rotary Hammer",
+    "manufacturerModel": "DPX-BRH18.2",
+    "category": "Rotary Hammers",
+    "voltage": "20V (MAX)",
+    "speed": "0–960 rpm",
+    "impactRate": "0–4260 ipm",
+    "details": {
+      "Motor": "50/25 brushless",
+      "Impact energy": "3.0 J",
+      "Drilling capacity": "Concrete 26 mm / wood 32 mm / steel 13 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 17,
+      "position": "middle"
+    },
+    "image": "/media/dpx-brh18-2.webp",
+    "imageAlt": "20V Rotary Hammer — DPX-BRH18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "This rotary hammer delivers 3.0 J per blow. Maximum drilling capacity varies by material."
+  },
+  {
+    "id": "dpx-brs18-1",
+    "name": "20V Reciprocating Saw",
+    "manufacturerModel": "DPX-BRS18.1",
+    "category": "Saws",
+    "voltage": "20V (MAX)",
+    "speed": "2,700 rpm",
+    "details": {
+      "Stroke length": "23 mm",
+      "Cutting depth": "Wood 255 mm / steel 25 mm / steel tube 130 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 17,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-brs18-1.webp",
+    "imageAlt": "20V Reciprocating Saw — DPX-BRS18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The reciprocating saw has a 23 mm stroke for cutting timber, steel plate and tubing."
+  },
+  {
+    "id": "dpx-bt18-1",
+    "name": "20V Trim Router",
+    "manufacturerModel": "DPX-BT18.1",
+    "category": "Routers",
+    "voltage": "20V (MAX)",
+    "speed": "10,000–30,000 rpm",
+    "details": {
+      "Speed levels": 6,
+      "Milling capacity": "0–40 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 18,
+      "position": "top"
+    },
+    "image": "/media/dpx-bt18-1.webp",
+    "imageAlt": "20V Trim Router — DPX-BT18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The trim router offers six speed settings and up to 40 mm of milling depth."
+  },
+  {
+    "id": "dpx-bl18-1",
+    "name": "20V Folding Blower",
+    "manufacturerModel": "DPX-BL18.1",
+    "category": "Blowers",
+    "voltage": "20V (MAX)",
+    "power": "320 W",
+    "details": {
+      "Air volume": "2.6 m³/min",
+      "Maximum air speed": "55 m/s",
+      "Speed levels": 3,
+      "Motor": "Brushed or brushless"
+    },
+    "description": "The handle folds to change the working angle. The extended tube directs airflow into narrow spaces.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 18,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bl18-1.webp",
+    "imageAlt": "20V Folding Blower — DPX-BL18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
+  },
+  {
+    "id": "dpx-bl18-2",
+    "name": "20V Cordless Blower",
+    "manufacturerModel": "DPX-BL18.2",
+    "category": "Blowers",
+    "voltage": "20V (MAX)",
+    "power": "400 W",
+    "details": {
+      "Air volume": "4.0 m³/min",
+      "Maximum air speed": "68 m/s",
+      "Speed levels": 6,
+      "Run time": "20–25 min",
+      "Charging time": "1 hour",
+      "Net weight": "2 kg",
+      "Motor": "Brushed or brushless"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 18,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-bl18-2.webp",
+    "imageAlt": "20V Cordless Blower — DPX-BL18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Six settings give a maximum air speed of 68 m/s. Choose a brushed or brushless motor."
+  },
+  {
+    "id": "dpx-bl18-3",
+    "name": "20V Cordless Blower",
+    "manufacturerModel": "DPX-BL18.3",
+    "category": "Blowers",
+    "voltage": "20V (MAX)",
+    "details": {
+      "Maximum airflow": "12 m³/min",
+      "Air speeds": "30 / 40 / 52 m/s"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 19,
+      "position": "top"
+    },
+    "image": "/media/dpx-bl18-3.webp",
+    "imageAlt": "20V Cordless Blower — DPX-BL18.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Three air speed settings deliver up to 12 m³/min of airflow."
+  },
+  {
+    "id": "px-bl18-4",
+    "name": "20V Cordless Blower",
+    "manufacturerModel": "PX-BL18.4",
+    "category": "Blowers",
+    "voltage": "20V",
+    "details": {
+      "Maximum airflow": "18 m³/min",
+      "Maximum air speed": "65 m/s",
+      "Speed levels": 3
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 19,
+      "position": "middle"
+    },
+    "image": "/media/px-bl18-4.webp",
+    "imageAlt": "20V Cordless Blower — PX-BL18.4",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Three air speed settings deliver up to 18 m³/min of airflow."
+  },
+  {
+    "id": "px-bl18-5",
+    "name": "20V Compact Blower",
+    "manufacturerModel": "PX-BL18.5",
+    "category": "Blowers",
+    "voltage": "20V",
+    "power": "550 W",
+    "details": {
+      "Maximum speed": "32,000 rpm",
+      "Wind pressure (catalogue rating)": "> 1500 G"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 19,
+      "position": "bottom"
+    },
+    "image": "/media/px-bl18-5.webp",
+    "imageAlt": "20V Compact Blower — PX-BL18.5",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "This compact 550 W blower reaches a maximum motor speed of 32,000 rpm."
+  },
+  {
+    "id": "dpx-sl18-1",
+    "name": "Portable Spotlight",
+    "manufacturerModel": "DPX-SL18.1",
+    "category": "Lighting and Fans",
+    "power": "30 W",
+    "details": {
+      "Light output": "2,400 lm",
+      "USB 2.0 output": "5V / 2A",
+      "Light modes": "3 brightness levels and SOS"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 20,
+      "position": "top"
+    },
+    "image": "/media/dpx-sl18-1.webp",
+    "imageAlt": "Portable Spotlight — DPX-SL18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Choose one of three brightness levels or SOS mode. The USB output supplies 5V at 2A."
+  },
+  {
+    "id": "dpx-fan18-1",
+    "name": "20V Portable Fan",
+    "manufacturerModel": "DPX-FAN18.1",
+    "category": "Lighting and Fans",
+    "voltage": "20V (MAX)",
+    "speed": "0–1000 / 0–1800 / 0–2500 rpm",
+    "details": {
+      "Blade diameter": "245 mm",
+      "Angle adjustment": "0–360°",
+      "USB-C output": "5V / 2A",
+      "Power option": "Optional charger connection"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 20,
+      "position": "middle"
+    },
+    "image": "/media/dpx-fan18-1.webp",
+    "imageAlt": "20V Portable Fan — DPX-FAN18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 245 mm fan has three speed settings and a fully adjustable tilt angle."
+  },
+  {
+    "id": "dpx-bc18-1",
+    "name": "Telescopic Brush Cutter",
+    "manufacturerModel": "DPX-BC18.1",
+    "category": "Brush Cutters",
+    "speed": "0–7600 rpm",
+    "details": {
+      "Motor": "775 brushed",
+      "Trimming diameter": "300 mm"
+    },
+    "description": "Adjust the shaft length, handle and head angle for trimming or edging.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 20,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-bc18-1.webp",
+    "imageAlt": "Telescopic Brush Cutter — DPX-BC18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
+  },
+  {
+    "id": "dpx-bc18-2",
+    "name": "20V Brush Cutter",
+    "manufacturerModel": "DPX-BC18.2",
+    "category": "Brush Cutters",
+    "voltage": "20V (MAX)",
+    "speed": "0–4000 / 0–5000 rpm",
+    "discDiameter": "255 mm",
+    "details": {
+      "Motor": "80/20 brushless"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 21,
+      "position": "top"
+    },
+    "image": "/media/dpx-bc18-2.webp",
+    "imageAlt": "20V Brush Cutter — DPX-BC18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 80/20 brushless motor drives a 255 mm blade. Choose the speed to suit the vegetation."
+  },
+  {
+    "id": "dpx-bc18-3",
+    "name": "20V Brush Cutter",
+    "manufacturerModel": "DPX-BC18.3",
+    "category": "Brush Cutters",
+    "voltage": "20V",
+    "speed": "0–5500 / 0–6500 rpm",
+    "discDiameter": "350 mm",
+    "details": {
+      "Motor": "71/20 brushless"
+    },
+    "description": "The power head accepts a trimmer, pole saw, nylon spool, hedge trimmer or extension pole. Confirm the attachment list when ordering.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 21,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bc18-3.webp",
+    "imageAlt": "20V Brush Cutter — DPX-BC18.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless"
+  },
+  {
+    "id": "dpx-spr18-1",
+    "name": "20V Garden Sprayer",
+    "manufacturerModel": "DPX-SPR18.1",
+    "category": "Sprayers and Washers",
+    "voltage": "20V (MAX)",
+    "capacity": "2,500 mAh",
+    "details": {
+      "Tank volume": "4 L",
+      "Flow rate": "500 ml/min"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 22,
+      "position": "top"
+    },
+    "image": "/media/dpx-spr18-1.webp",
+    "imageAlt": "20V Garden Sprayer — DPX-SPR18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "rated",
+    "description": "The garden sprayer delivers a flow rate of 500 ml/min."
+  },
+  {
+    "id": "dpx-cw18-1",
+    "name": "20V Portable Car Washer",
+    "manufacturerModel": "DPX-CW18.1",
+    "category": "Sprayers and Washers",
+    "voltage": "20V (MAX)",
+    "details": {
+      "Flow rate": "3.3 L/min",
+      "Pressure": "14–15 bar",
+      "Run time": "16–30 min"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 22,
+      "position": "middle"
+    },
+    "image": "/media/dpx-cw18-1.webp",
+    "imageAlt": "20V Portable Car Washer — DPX-CW18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The portable car washer delivers 3.3 L/min at 14–15 bar."
+  },
+  {
+    "id": "dpx-p18-1",
+    "name": "20V Pruning Shears",
+    "manufacturerModel": "DPX-P18.1",
+    "category": "Pruning Shears",
+    "voltage": "20V (MAX)",
+    "details": {
+      "Motor": "31/63 brushless",
+      "Cutting capacity": "30 mm",
+      "Blade opening": "10 / 20 / 30 mm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 22,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-p18-1.webp",
+    "imageAlt": "20V Pruning Shears — DPX-P18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Three blade openings let you match the shears to branches up to 30 mm in diameter."
+  },
+  {
+    "id": "dpx-es18-1",
+    "name": "20V 6 in Chainsaw",
+    "manufacturerModel": "DPX-ES18.1",
+    "category": "Chainsaws",
+    "voltage": "20V (MAX)",
+    "speed": "3200 rpm",
+    "details": {
+      "Motor": "48/15 brushless",
+      "Bar length": "6 in",
+      "Maximum power": "400 W",
+      "Cutting diameter": "120 mm",
+      "Oil tank": "30 ml",
+      "Lubrication": "Manual",
+      "Handle positions": 3,
+      "Switch": "Emergency stop"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 23,
+      "position": "top"
+    },
+    "image": "/media/dpx-es18-1.webp",
+    "imageAlt": "20V 6 in Chainsaw — DPX-ES18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 6 in bar pairs with a 48/15 brushless motor."
+  },
+  {
+    "id": "dpx-es18-2",
+    "name": "20V 8 in Chainsaw",
+    "manufacturerModel": "DPX-ES18.2",
+    "category": "Chainsaws",
+    "voltage": "20V (MAX)",
+    "speed": "3800 rpm",
+    "details": {
+      "Motor": "48/20 brushless",
+      "Bar length": "8 in",
+      "Maximum power": "600 W",
+      "Cutting diameter": "160 mm",
+      "Oil tank": "30 ml",
+      "Lubrication": "Automatic piston pump",
+      "Handle positions": 3,
+      "Switch": "Emergency stop"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 23,
+      "position": "middle"
+    },
+    "image": "/media/dpx-es18-2.webp",
+    "imageAlt": "20V 8 in Chainsaw — DPX-ES18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 8 in bar pairs with a 48/20 brushless motor."
+  },
+  {
+    "id": "dpx-es18-3",
+    "name": "20V 12 in Chainsaw",
+    "manufacturerModel": "DPX-ES18.3",
+    "category": "Chainsaws",
+    "voltage": "20V (MAX)",
+    "speed": "4500 rpm",
+    "details": {
+      "Motor": "50/25 brushless",
+      "Bar length": "12 in",
+      "Maximum power": "800 W",
+      "Cutting diameter": "250 mm",
+      "Oil tank": "120 ml",
+      "Lubrication": "Automatic piston pump",
+      "Switch": "Emergency stop"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 23,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-es18-3.webp",
+    "imageAlt": "20V 12 in Chainsaw — DPX-ES18.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 12 in bar pairs with a 50/25 brushless motor."
+  },
+  {
+    "id": "dpx-es18-4",
+    "name": "20V 6 in Chainsaw",
+    "manufacturerModel": "DPX-ES18.4",
+    "category": "Chainsaws",
+    "voltage": "20V (MAX)",
+    "speed": "3500 rpm",
+    "details": {
+      "Motor": "38/25 brushless, brushed option",
+      "Bar length": "6 in"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 24,
+      "position": "top"
+    },
+    "image": "/media/dpx-es18-4.webp",
+    "imageAlt": "20V 6 in Chainsaw — DPX-ES18.4",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 6 in bar runs at 3500 rpm without load. Ask for the brushed or brushless motor option."
+  },
+  {
+    "id": "dpx-es18-5",
+    "name": "20V 4 in Chainsaw",
+    "manufacturerModel": "DPX-ES18.5",
+    "category": "Chainsaws",
+    "voltage": "20V (MAX)",
+    "speed": "4000 rpm",
+    "details": {
+      "Motor": "38/25 brushless, brushed option",
+      "Bar length": "4 in"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 24,
+      "position": "middle"
+    },
+    "image": "/media/dpx-es18-5.webp",
+    "imageAlt": "20V 4 in Chainsaw — DPX-ES18.5",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 4 in bar runs at 4000 rpm without load. Ask for the brushed or brushless motor option."
+  },
+  {
+    "id": "dpx-sd18-2",
+    "name": "3.6V DC Electric Screwdriver",
+    "manufacturerModel": "DPX-SD18.2",
+    "category": "Electric Screwdrivers",
+    "voltage": "3.6V DC",
+    "torque": "2.2 N·m (electric)",
+    "capacity": "800 mAh",
+    "speed": "230 rpm",
+    "details": {
+      "Manual torque": "10 N·m",
+      "Bit diameter": "6.35 mm",
+      "Run time": "Approx. 40 min"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 24,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-sd18-2.webp",
+    "imageAlt": "3.6V DC Electric Screwdriver — DPX-SD18.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "rated",
+    "description": "This compact electric screwdriver has a 800 mAh battery rating and runs at 230 rpm without load."
+  },
+  {
+    "id": "dpx-sd18-3",
+    "name": "3.6V DC Electric Screwdriver",
+    "manufacturerModel": "DPX-SD18.3",
+    "category": "Electric Screwdrivers",
+    "voltage": "3.6V DC",
+    "torque": "2.2 N·m (electric)",
+    "capacity": "800 mAh",
+    "speed": "230 rpm",
+    "details": {
+      "Manual torque": "10 N·m",
+      "Bit diameter": "6.35 mm",
+      "Run time": "Approx. 40 min"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 25,
+      "position": "top"
+    },
+    "image": "/media/dpx-sd18-3.webp",
+    "imageAlt": "3.6V DC Electric Screwdriver — DPX-SD18.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "rated",
+    "description": "This compact electric screwdriver has a 800 mAh battery rating and runs at 230 rpm without load."
+  },
+  {
+    "id": "dpx-sd18-4",
+    "name": "3.6V DC Electric Screwdriver",
+    "manufacturerModel": "DPX-SD18.4",
+    "category": "Electric Screwdrivers",
+    "voltage": "3.6V DC",
+    "torque": "5 / 2.5 N·m (hard / soft)",
+    "speed": "250 rpm",
+    "capacity": "1.5 Ah",
+    "torqueSettings": "3 levels",
+    "details": {
+      "Manual torque": "10 N·m",
+      "Bit diameter": "6.35 mm",
+      "Charging": "USB-C",
+      "Features": "Forward and reverse, battery indicator, delayed LED shutoff, battery temperature protection"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 25,
+      "position": "middle"
+    },
+    "image": "/media/dpx-sd18-4.webp",
+    "imageAlt": "3.6V DC Electric Screwdriver — DPX-SD18.4",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "rated",
+    "description": "This rechargeable screwdriver has three torque settings, a USB-C charging port and a battery indicator."
+  },
+  {
+    "id": "dpx-sd18-5",
+    "name": "3.6V Electric Screwdriver",
+    "manufacturerModel": "DPX-SD18.5",
+    "category": "Electric Screwdrivers",
+    "voltage": "3.6V (MAX)",
+    "torque": "5.5 N·m (electric)",
+    "speed": "220 rpm",
+    "capacity": "1.5 Ah",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 25,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-sd18-5.webp",
+    "imageAlt": "3.6V Electric Screwdriver — DPX-SD18.5",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "rated",
+    "description": "This compact electric screwdriver has a 1.5 Ah battery rating and runs at 220 rpm without load."
+  },
+  {
+    "id": "dpx-bmt-1",
+    "name": "20V Oscillating Multi Tool",
+    "manufacturerModel": "DPX-BMT-1",
+    "category": "Multi Tools",
+    "voltage": "20V (MAX)",
+    "speed": "5,000–9,000 rpm",
+    "details": {
+      "Stroke rates": "10,000 / 12,000 / 15,000 / 18,000 / 20,000 per minute",
+      "Housing": "Shock absorbing"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 26,
+      "position": "top"
+    },
+    "image": "/media/dpx-bmt-1.webp",
+    "imageAlt": "20V Oscillating Multi Tool — DPX-BMT-1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Select one of five stroke rates from 10,000 to 20,000 per minute. A shock-absorbing housing supports handheld use."
+  },
+  {
+    "id": "dpx-hg-1",
+    "name": "18V Heat Gun",
+    "manufacturerModel": "DPX-HG-1",
+    "category": "Heat Guns",
+    "voltage": "18V",
+    "power": "350 W",
+    "details": {
+      "Airflow": "200 / 300 L/min",
+      "Temperature ranges": "30–400°C / 30–550°C",
+      "Nozzles": "Flat, curved and round"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 26,
+      "position": "middle"
+    },
+    "image": "/media/dpx-hg-1.webp",
+    "imageAlt": "18V Heat Gun — DPX-HG-1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Select between two airflow and temperature ranges. Flat, curved and round nozzles direct the heat."
+  },
+  {
+    "id": "dpx-rw18-1",
+    "name": "18V Ratchet Wrench",
+    "manufacturerModel": "DPX-RW18.1",
+    "category": "Ratchet Wrenches",
+    "voltage": "18V",
+    "torque": "120 N·m",
+    "rotationSpeed": "0–600 rpm",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 26,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-rw18-1.webp",
+    "imageAlt": "18V Ratchet Wrench — DPX-RW18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "This inline ratchet offers up to 120 N·m of torque with a rotational speed of up to 600 rpm."
+  },
+  {
+    "id": "dpx-ca18-1",
+    "name": "USB Charger Adapter",
+    "manufacturerModel": "DPX-CA18.1",
+    "category": "Charger Adapters",
+    "details": {
+      "Input": "DC 12–24V",
+      "USB-C output": "20V / 2.25A, 15V / 3A, 12V / 3.5A, 5V / 6A",
+      "USB-A output": "5V / 5A",
+      "Light output": "600 lm"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 27,
+      "position": "top"
+    },
+    "image": "/media/dpx-ca18-1.webp",
+    "imageAlt": "USB Charger Adapter — DPX-CA18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "adapter",
+    "description": "This adapter provides USB-C and USB-A outputs and incorporates a 600-lumen light."
+  },
+  {
+    "id": "dpx-ctv18-1",
+    "name": "Tile Vibrator",
+    "manufacturerModel": "DPX-CTV18.1",
+    "category": "Tile Vibrators",
+    "details": {
+      "Vibration rate": "2,800–5,500 per minute",
+      "Speed levels": 8,
+      "Pad diameter": "135 mm",
+      "Maximum lift": "50 kg"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 27,
+      "position": "middle"
+    },
+    "image": "/media/dpx-ctv18-1.webp",
+    "imageAlt": "Tile Vibrator — DPX-CTV18.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Eight vibration settings let you adjust the 135 mm pad for tile placement."
+  },
+  {
+    "id": "dpx-bc40-1",
+    "name": "40V Brush Cutter",
+    "manufacturerModel": "DPX-BC40.1",
+    "category": "Brush Cutters",
+    "voltage": "40V",
+    "speed": "0–4000 / 0–5000 rpm",
+    "discDiameter": "255 mm",
+    "details": {
+      "Motor": "80/20 brushless"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 27,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-bc40-1.webp",
+    "imageAlt": "40V Brush Cutter — DPX-BC40.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 80/20 brushless motor drives a 255 mm blade. Choose the speed to suit the vegetation."
+  },
+  {
+    "id": "dpx-bc40-2",
+    "name": "40V Dual-Battery Brush Cutter",
+    "manufacturerModel": "DPX-BC40.2",
+    "category": "Brush Cutters",
+    "voltage": "40V (2 × 20V)",
+    "speed": "0–4500 / 0–5300 / 0–6000 rpm",
+    "discDiameter": "420 mm",
+    "details": {
+      "Motor": "80/20 brushless"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 28,
+      "position": "top"
+    },
+    "image": "/media/dpx-bc40-2.webp",
+    "imageAlt": "40V Dual-Battery Brush Cutter — DPX-BC40.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 80/20 brushless motor drives a 420 mm blade. Choose the speed to suit the vegetation."
+  },
+  {
+    "id": "dpx-bl40-1",
+    "name": "40V Dual-Battery Cordless Blower",
+    "manufacturerModel": "DPX-BL40.1",
+    "category": "Blowers",
+    "voltage": "40V (2 × 20V)",
+    "details": {
+      "Maximum airflow": "14 m³/min",
+      "Air speed": "30 / 45 / 60 m/s",
+      "Speed levels": 3
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 28,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bl40-1.webp",
+    "imageAlt": "40V Dual-Battery Cordless Blower — DPX-BL40.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Three air speed settings deliver up to 14 m³/min of airflow."
+  },
+  {
+    "id": "dpx-bl40-2",
+    "name": "40V Dual-Battery Cordless Blower",
+    "manufacturerModel": "DPX-BL40.2",
+    "category": "Blowers",
+    "voltage": "40V (2 × 20V)",
+    "details": {
+      "Maximum airflow": "22 m³/min",
+      "Air speed": "75 m/s maximum",
+      "Speed levels": 3
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 28,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-bl40-2.webp",
+    "imageAlt": "40V Dual-Battery Cordless Blower — DPX-BL40.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Three air speed settings deliver up to 22 m³/min of airflow."
+  },
+  {
+    "id": "dpx-bag40-1",
+    "name": "40V Cordless Angle Grinder",
+    "manufacturerModel": "DPX-BAG40.1",
+    "category": "Angle Grinders",
+    "voltage": "40V",
+    "speed": "7,800 rpm",
+    "discDiameter": "180 / 230 mm",
+    "details": {
+      "Motor": "50/55 or 60/40 brushless",
+      "Options": "Gyroscope and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 29,
+      "position": "top"
+    },
+    "image": "/media/dpx-bag40-1.webp",
+    "imageAlt": "40V Cordless Angle Grinder — DPX-BAG40.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Choose a 180 or 230 mm wheel. The brushless motor runs at 7,800 rpm without load."
+  },
+  {
+    "id": "dpx-bag40-2",
+    "name": "40V Dual-Battery Cordless Angle Grinder",
+    "manufacturerModel": "DPX-BAG40.2",
+    "category": "Angle Grinders",
+    "voltage": "40V (2 × 20V)",
+    "speed": "7,800 rpm",
+    "discDiameter": "180 / 230 mm",
+    "details": {
+      "Motor": "50/55 or 60/40 brushless",
+      "Options": "Gyroscope and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 29,
+      "position": "middle"
+    },
+    "image": "/media/dpx-bag40-2.webp",
+    "imageAlt": "40V Dual-Battery Cordless Angle Grinder — DPX-BAG40.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "Choose a 180 or 230 mm wheel. The brushless motor runs at 7,800 rpm without load."
+  },
+  {
+    "id": "dpx-es40-1",
+    "name": "40V Chainsaw",
+    "manufacturerModel": "DPX-ES40.1",
+    "category": "Chainsaws",
+    "voltage": "40V (MAX)",
+    "speed": "0–7500 rpm",
+    "details": {
+      "Motor": "85/30 brushless",
+      "Maximum power": "1,650 W",
+      "Cutting diameter": "405 mm",
+      "Oil tank": "120 ml",
+      "Lubrication": "Automatic worm drive",
+      "Battery options": "Standard or intelligent"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 29,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-es40-1.webp",
+    "imageAlt": "40V Chainsaw — DPX-ES40.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 120 ml tank feeds an automatic lubrication system. The catalogue lists standard and intelligent battery options."
+  },
+  {
+    "id": "dpx-biw40-1",
+    "name": "40V Impact Wrench",
+    "manufacturerModel": "DPX-BIW40.1",
+    "category": "Impact Wrenches",
+    "voltage": "40V (MAX)",
+    "torque": "1350 N·m",
+    "speed": "0–1200 / 0–1400 / 0–1700 rpm",
+    "impactRate": "0–2000 ipm",
+    "drive": "3/4 or 1/2 in",
+    "details": {
+      "Motor": "50/25 brushless",
+      "Torque levels": 3
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 30,
+      "position": "top"
+    },
+    "image": "/media/dpx-biw40-1.webp",
+    "imageAlt": "40V Impact Wrench — DPX-BIW40.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "cordless",
+    "description": "The 50/25 brushless motor delivers up to 1350 N·m of torque. Drive size is 3/4 or 1/2 in."
+  },
+  {
+    "id": "dpx-tbc1",
+    "name": "Tool Box Cart",
+    "manufacturerModel": "DPX-TBC1",
+    "category": "Tool Storage",
+    "details": {
+      "Design": "Wheeled platform with retractable handle"
+    },
+    "description": "The wheeled platform has a telescoping handle that retracts for storage. Please confirm your preferred box configuration.",
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 30,
+      "position": "middle"
+    },
+    "image": "/media/dpx-tbc1.webp",
+    "imageAlt": "Tool Box Cart — DPX-TBC1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "storage"
+  },
+  {
+    "id": "dpx-ab105-1",
+    "name": "10 L Accessory Organizer",
+    "manufacturerModel": "DPX-AB105.1",
+    "category": "Tool Storage",
+    "details": {
+      "Outer dimensions": "395.5 × 295.5 × 105 mm",
+      "Inner dimensions": "388 × 287 × 87 mm",
+      "Volume": "10 L",
+      "Maximum load": "40 kg",
+      "Compartments": 13
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 30,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-ab105-1.webp",
+    "imageAlt": "10 L Accessory Organizer — DPX-AB105.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "storage",
+    "description": "The 10 L case measures 395.5 × 295.5 × 105 mm externally and supports a maximum load of 40 kg."
+  },
+  {
+    "id": "dpx-tb105-1",
+    "name": "10 L Tool Box",
+    "manufacturerModel": "DPX-TB105.1",
+    "category": "Tool Storage",
+    "details": {
+      "Outer dimensions": "395.5 × 295.5 × 105 mm",
+      "Inner dimensions": "388 × 287 × 87 mm",
+      "Volume": "10 L",
+      "Maximum load": "40 kg"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 31,
+      "position": "top"
+    },
+    "image": "/media/dpx-tb105-1.webp",
+    "imageAlt": "10 L Tool Box — DPX-TB105.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "storage",
+    "description": "The 10 L case measures 395.5 × 295.5 × 105 mm externally and supports a maximum load of 40 kg."
+  },
+  {
+    "id": "dpx-tb155-1",
+    "name": "15 L Tool Box",
+    "manufacturerModel": "DPX-TB155.1",
+    "category": "Tool Storage",
+    "details": {
+      "Outer dimensions": "395.5 × 295.5 × 155 mm",
+      "Inner dimensions": "388 × 287 × 137 mm",
+      "Volume": "15 L",
+      "Maximum load": "40 kg"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 31,
+      "position": "middle"
+    },
+    "image": "/media/dpx-tb155-1.webp",
+    "imageAlt": "15 L Tool Box — DPX-TB155.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "storage",
+    "description": "The 15 L case measures 395.5 × 295.5 × 155 mm externally and supports a maximum load of 40 kg."
+  },
+  {
+    "id": "dpx-tb185-1",
+    "name": "19 L Tool Box",
+    "manufacturerModel": "DPX-TB185.1",
+    "category": "Tool Storage",
+    "details": {
+      "Outer dimensions": "395.5 × 295.5 × 185 mm",
+      "Inner dimensions": "388 × 287 × 167 mm",
+      "Volume": "19 L",
+      "Maximum load": "40 kg"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 31,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-tb185-1.webp",
+    "imageAlt": "19 L Tool Box — DPX-TB185.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "storage",
+    "description": "The 19 L case measures 395.5 × 295.5 × 185 mm externally and supports a maximum load of 40 kg."
+  },
+  {
+    "id": "dpx-tb215-1",
+    "name": "22 L Tool Box",
+    "manufacturerModel": "DPX-TB215.1",
+    "category": "Tool Storage",
+    "details": {
+      "Outer dimensions": "395.5 × 295.5 × 215 mm",
+      "Inner dimensions": "388 × 287 × 197 mm",
+      "Volume": "22 L",
+      "Maximum load": "40 kg"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 32,
+      "position": "top"
+    },
+    "image": "/media/dpx-tb215-1.webp",
+    "imageAlt": "22 L Tool Box — DPX-TB215.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "storage",
+    "description": "The 22 L case measures 395.5 × 295.5 × 215 mm externally and supports a maximum load of 40 kg."
+  },
+  {
+    "id": "dpx-tb330-1",
+    "name": "33 L Tool Box",
+    "manufacturerModel": "DPX-TB330.1",
+    "category": "Tool Storage",
+    "details": {
+      "Outer dimensions": "395.5 × 295.5 × 330 mm",
+      "Inner dimensions": "388 × 287 × 312 mm",
+      "Volume": "33 L",
+      "Maximum load": "40 kg"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 32,
+      "position": "middle"
+    },
+    "image": "/media/dpx-tb330-1.webp",
+    "imageAlt": "33 L Tool Box — DPX-TB330.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "storage",
+    "description": "The 33 L case measures 395.5 × 295.5 × 330 mm externally and supports a maximum load of 40 kg."
+  },
+  {
+    "id": "dpx-iqb2-0ah",
+    "name": "20V 2.0 Ah Battery Pack",
+    "manufacturerModel": "DPX-IQB2.0Ah",
+    "category": "Batteries",
+    "voltage": "20V (MAX)",
+    "capacity": "2.0 Ah",
+    "details": {
+      "Energy": "36 Wh"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 32,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-iqb2-0ah.webp",
+    "imageAlt": "20V 2.0 Ah Battery Pack — DPX-IQB2.0Ah",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "pack",
+    "description": "This 2.0 Ah pack is rated at 36 Wh. Confirm the tool model and charger connection when requesting a quote."
+  },
+  {
+    "id": "dpx-iqb3-0ah",
+    "name": "20V 3.0 Ah Battery Pack",
+    "manufacturerModel": "DPX-IQB3.0Ah",
+    "category": "Batteries",
+    "voltage": "20V (MAX)",
+    "capacity": "3.0 Ah",
+    "details": {
+      "Energy": "54 Wh"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 33,
+      "position": "first"
+    },
+    "image": "/media/dpx-iqb3-0ah.webp",
+    "imageAlt": "20V 3.0 Ah Battery Pack — DPX-IQB3.0Ah",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "pack",
+    "description": "This 3.0 Ah pack is rated at 54 Wh. Confirm the tool model and charger connection when requesting a quote."
+  },
+  {
+    "id": "dpx-iqb4-0ah",
+    "name": "20V 4.0 Ah Battery Pack",
+    "manufacturerModel": "DPX-IQB4.0Ah",
+    "category": "Batteries",
+    "voltage": "20V (MAX)",
+    "capacity": "4.0 Ah",
+    "details": {
+      "Energy": "72 Wh"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 33,
+      "position": "second"
+    },
+    "image": "/media/dpx-iqb4-0ah.webp",
+    "imageAlt": "20V 4.0 Ah Battery Pack — DPX-IQB4.0Ah",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "pack",
+    "description": "This 4.0 Ah pack is rated at 72 Wh. Confirm the tool model and charger connection when requesting a quote."
+  },
+  {
+    "id": "dpx-iqb5-0ah",
+    "name": "20V 5.0 Ah Battery Pack",
+    "manufacturerModel": "DPX-IQB5.0Ah",
+    "category": "Batteries",
+    "voltage": "20V (MAX)",
+    "capacity": "5.0 Ah",
+    "details": {
+      "Energy": "90 Wh"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 33,
+      "position": "third"
+    },
+    "image": "/media/dpx-iqb5-0ah.webp",
+    "imageAlt": "20V 5.0 Ah Battery Pack — DPX-IQB5.0Ah",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "pack",
+    "description": "This 5.0 Ah pack is rated at 90 Wh. Confirm the tool model and charger connection when requesting a quote."
+  },
+  {
+    "id": "dpx-iqb6-0ah",
+    "name": "20V 6.0 Ah Battery Pack",
+    "manufacturerModel": "DPX-IQB6.0Ah",
+    "category": "Batteries",
+    "voltage": "20V (MAX)",
+    "capacity": "6.0 Ah",
+    "details": {
+      "Energy": "108 Wh"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 33,
+      "position": "fourth"
+    },
+    "image": "/media/dpx-iqb6-0ah.webp",
+    "imageAlt": "20V 6.0 Ah Battery Pack — DPX-IQB6.0Ah",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "pack",
+    "description": "This 6.0 Ah pack is rated at 108 Wh. Confirm the tool model and charger connection when requesting a quote."
+  },
+  {
+    "id": "dpx-iqb8-0ah",
+    "name": "20V 8.0 Ah Battery Pack",
+    "manufacturerModel": "DPX-IQB8.0Ah",
+    "category": "Batteries",
+    "voltage": "20V (MAX)",
+    "capacity": "8.0 Ah",
+    "details": {
+      "Energy": "144 Wh"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 34,
+      "position": "first"
+    },
+    "image": "/media/dpx-iqb8-0ah.webp",
+    "imageAlt": "20V 8.0 Ah Battery Pack — DPX-IQB8.0Ah",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "pack",
+    "description": "This 8.0 Ah pack is rated at 144 Wh. Confirm the tool model and charger connection when requesting a quote."
+  },
+  {
+    "id": "dpx-c1-0a",
+    "name": "1.0 A Plug-in Charger",
+    "manufacturerModel": "DPX-C1.0A",
+    "category": "Chargers",
+    "details": {
+      "Input": "100–240V AC, 50–60 Hz",
+      "Power consumption": "25 W",
+      "Output voltage": "20V (MAX)",
+      "Output current": "1.0 A"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 34,
+      "position": "second"
+    },
+    "image": "/media/dpx-c1-0a.webp",
+    "imageAlt": "1.0 A Plug-in Charger — DPX-C1.0A",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "charger",
+    "description": "This charger accepts 100–240V AC at 50–60 Hz. Its rated output is 1.0 A at 20V maximum."
+  },
+  {
+    "id": "dpx-c1-5a",
+    "name": "1.0–1.5 A Plug-in Charger",
+    "manufacturerModel": "DPX-C1.5A",
+    "category": "Chargers",
+    "details": {
+      "Input": "100–240V AC, 50–60 Hz",
+      "Power consumption": "35 W",
+      "Output voltage": "20V (MAX)",
+      "Output current": "1.0–1.5 A"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 34,
+      "position": "third"
+    },
+    "image": "/media/dpx-c1-5a.webp",
+    "imageAlt": "1.0–1.5 A Plug-in Charger — DPX-C1.5A",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "charger",
+    "description": "This charger accepts 100–240V AC at 50–60 Hz. Its rated output is 1.0–1.5 A at 20V maximum."
+  },
+  {
+    "id": "dpx-iqc2-3a",
+    "name": "2.3 A Desktop Charger",
+    "manufacturerModel": "DPX-IQC2.3A",
+    "category": "Chargers",
+    "details": {
+      "Input": "100–240V AC, 50–60 Hz",
+      "Power consumption": "55 W",
+      "Output voltage": "20V (MAX)",
+      "Output current": "2.3 A"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 34,
+      "position": "fourth"
+    },
+    "image": "/media/dpx-iqc2-3a.webp",
+    "imageAlt": "2.3 A Desktop Charger — DPX-IQC2.3A",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "charger",
+    "description": "This charger accepts 100–240V AC at 50–60 Hz. Its rated output is 2.3 A at 20V maximum."
+  },
+  {
+    "id": "dpx-iqc3-0a",
+    "name": "3.0 A Desktop Charger",
+    "manufacturerModel": "DPX-IQC3.0A",
+    "category": "Chargers",
+    "details": {
+      "Input": "100–240V AC, 50–60 Hz",
+      "Power consumption": "65 W",
+      "Output voltage": "20V (MAX)",
+      "Output current": "3.0 A"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 35,
+      "position": "top"
+    },
+    "image": "/media/dpx-iqc3-0a.webp",
+    "imageAlt": "3.0 A Desktop Charger — DPX-IQC3.0A",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "charger",
+    "description": "This charger accepts 100–240V AC at 50–60 Hz. Its rated output is 3.0 A at 20V maximum."
+  },
+  {
+    "id": "dpx-iqc4-0a",
+    "name": "4.0 A Desktop Charger",
+    "manufacturerModel": "DPX-IQC4.0A",
+    "category": "Chargers",
+    "details": {
+      "Input": "100–240V AC, 50–60 Hz",
+      "Power consumption": "105 W",
+      "Output voltage": "20V (MAX)",
+      "Output current": "4.0 A"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 35,
+      "position": "middle"
+    },
+    "image": "/media/dpx-iqc4-0a.webp",
+    "imageAlt": "4.0 A Desktop Charger — DPX-IQC4.0A",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "charger",
+    "description": "This charger accepts 100–240V AC at 50–60 Hz. Its rated output is 4.0 A at 20V maximum."
+  },
+  {
+    "id": "dpx-iqc3-0a-2",
+    "name": "2-Bay Desktop Charger",
+    "manufacturerModel": "DPX-IQC3.0A*2",
+    "category": "Chargers",
+    "details": {
+      "Input": "100–240V AC, 50–60 Hz",
+      "Power consumption": "65 W × 2",
+      "Output voltage": "20V (MAX)",
+      "Output current": "3.0 A × 2",
+      "Charging modes": "Simultaneous or sequential",
+      "Ports": "USB and USB-C"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 35,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-iqc3-0a-2.webp",
+    "imageAlt": "2-Bay Desktop Charger — DPX-IQC3.0A*2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "charger",
+    "description": "This charger accepts 100–240V AC at 50–60 Hz. Its rated output is 3.0 A × 2 at 20V maximum."
+  },
+  {
+    "id": "dpx-iqc3-0a-3",
+    "name": "3-Bay Desktop Charger",
+    "manufacturerModel": "DPX-IQC3.0A*3",
+    "category": "Chargers",
+    "details": {
+      "Input": "100–240V AC, 50–60 Hz",
+      "Power consumption": "65 W × 3",
+      "Output voltage": "20V (MAX)",
+      "Output current": "3.0 A × 3",
+      "Charging modes": "Simultaneous or sequential"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 36,
+      "position": "top"
+    },
+    "image": "/media/dpx-iqc3-0a-3.webp",
+    "imageAlt": "3-Bay Desktop Charger — DPX-IQC3.0A*3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "charger",
+    "description": "This charger accepts 100–240V AC at 50–60 Hz. Its rated output is 3.0 A × 3 at 20V maximum."
+  },
+  {
+    "id": "dpx-iqc9-0a",
+    "name": "9.0 A Desktop Charger",
+    "manufacturerModel": "DPX-IQC9.0A",
+    "category": "Chargers",
+    "details": {
+      "Input": "100–240V AC, 50–60 Hz",
+      "Power consumption": "200 W",
+      "Output voltage": "20V (MAX)",
+      "Output current": "9.0 A"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 36,
+      "position": "middle"
+    },
+    "image": "/media/dpx-iqc9-0a.webp",
+    "imageAlt": "9.0 A Desktop Charger — DPX-IQC9.0A",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "charger",
+    "description": "This charger accepts 100–240V AC at 50–60 Hz. Its rated output is 9.0 A at 20V maximum."
+  },
+  {
+    "id": "dpx-acbl-1",
+    "name": "Corded Blower",
+    "manufacturerModel": "DPX-ACBL.1",
+    "category": "Blowers",
+    "voltage": "220–230V AC",
+    "power": "450 / 600 W",
+    "details": {
+      "Air volume": "3.0 m³/min",
+      "Speed levels": 6
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 36,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-acbl-1.webp",
+    "imageAlt": "Corded Blower — DPX-ACBL.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "Choose from six speed levels for a maximum airflow of 3.0 m³/min. The AC motor is available in 450 W and 600 W versions."
+  },
+  {
+    "id": "dpx-acbl-2",
+    "name": "Corded Blower",
+    "manufacturerModel": "DPX-ACBL.2",
+    "category": "Blowers",
+    "voltage": "220–230V AC",
+    "power": "450 / 600 W",
+    "details": {
+      "Air volume": "3.0 m³/min",
+      "Speed levels": 6
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 37,
+      "position": "top"
+    },
+    "image": "/media/dpx-acbl-2.webp",
+    "imageAlt": "Corded Blower — DPX-ACBL.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "Choose from six speed levels for a maximum airflow of 3.0 m³/min. The AC motor is available in 450 W and 600 W versions."
+  },
+  {
+    "id": "dpx-acbl-3",
+    "name": "Corded Blower",
+    "manufacturerModel": "DPX-ACBL.3",
+    "category": "Blowers",
+    "voltage": "220–230V AC",
+    "power": "450 / 600 W",
+    "details": {
+      "Air volume": "3.0 m³/min",
+      "Speed levels": 6
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 37,
+      "position": "middle"
+    },
+    "image": "/media/dpx-acbl-3.webp",
+    "imageAlt": "Corded Blower — DPX-ACBL.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "Choose from six speed levels for a maximum airflow of 3.0 m³/min. The AC motor is available in 450 W and 600 W versions."
+  },
+  {
+    "id": "dpx-acbag-1",
+    "name": "1200 W Corded Angle Grinder",
+    "manufacturerModel": "DPX-ACBAG.1",
+    "category": "Angle Grinders",
+    "voltage": "220V",
+    "power": "1200 W",
+    "speed": "5,000–11,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "43/35 brushless",
+      "Switch": "Electronic rear button",
+      "Options": "Quick-change wheel guard and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 37,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-acbag-1.webp",
+    "imageAlt": "1200 W Corded Angle Grinder — DPX-ACBAG.1",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "This 1200 W grinder runs on 220V AC and takes 100 / 115 / 125 mm grinding wheels."
+  },
+  {
+    "id": "dpx-acbag-2",
+    "name": "1200 W Corded Angle Grinder",
+    "manufacturerModel": "DPX-ACBAG.2",
+    "category": "Angle Grinders",
+    "voltage": "220V",
+    "power": "1200 W",
+    "speed": "5,000–11,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "43/35 brushless",
+      "Switch": "Electronic side button",
+      "Options": "Quick-change wheel guard and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 38,
+      "position": "top"
+    },
+    "image": "/media/dpx-acbag-2.webp",
+    "imageAlt": "1200 W Corded Angle Grinder — DPX-ACBAG.2",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "This 1200 W grinder runs on 220V AC and takes 100 / 115 / 125 mm grinding wheels."
+  },
+  {
+    "id": "dpx-acbag-3",
+    "name": "1500 W Corded Angle Grinder",
+    "manufacturerModel": "DPX-ACBAG.3",
+    "category": "Angle Grinders",
+    "voltage": "220V",
+    "power": "1500 W",
+    "speed": "5,000–11,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "43/45 brushless",
+      "Switch": "Electronic rear button",
+      "Options": "Quick-change wheel guard and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 38,
+      "position": "middle"
+    },
+    "image": "/media/dpx-acbag-3.webp",
+    "imageAlt": "1500 W Corded Angle Grinder — DPX-ACBAG.3",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "This 1500 W grinder runs on 220V AC and takes 100 / 115 / 125 mm grinding wheels."
+  },
+  {
+    "id": "dpx-acbag-4",
+    "name": "1500 W Corded Angle Grinder",
+    "manufacturerModel": "DPX-ACBAG.4",
+    "category": "Angle Grinders",
+    "voltage": "220V",
+    "power": "1500 W",
+    "speed": "5,000–11,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "43/45 brushless",
+      "Switch": "Electronic side button",
+      "Options": "Quick-change wheel guard and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 38,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-acbag-4.webp",
+    "imageAlt": "1500 W Corded Angle Grinder — DPX-ACBAG.4",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "This 1500 W grinder runs on 220V AC and takes 100 / 115 / 125 mm grinding wheels."
+  },
+  {
+    "id": "dpx-acbag-5",
+    "name": "1500 W Corded Angle Grinder",
+    "manufacturerModel": "DPX-ACBAG.5",
+    "category": "Angle Grinders",
+    "voltage": "220V",
+    "power": "1500 W",
+    "speed": "5,000–11,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "43/45 brushless",
+      "Switch": "Mechanical side switch",
+      "Options": "Quick-change wheel guard and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 39,
+      "position": "top"
+    },
+    "image": "/media/dpx-acbag-5.webp",
+    "imageAlt": "1500 W Corded Angle Grinder — DPX-ACBAG.5",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "This 1500 W grinder runs on 220V AC and takes 100 / 115 / 125 mm grinding wheels."
+  },
+  {
+    "id": "dpx-acbag-6",
+    "name": "1800 W Corded Angle Grinder",
+    "manufacturerModel": "DPX-ACBAG.6",
+    "category": "Angle Grinders",
+    "voltage": "220V",
+    "power": "1800 W",
+    "speed": "11,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "48/45 brushless",
+      "Switch": "Electronic rear button",
+      "Options": "Quick-change wheel guard and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 39,
+      "position": "middle"
+    },
+    "image": "/media/dpx-acbag-6.webp",
+    "imageAlt": "1800 W Corded Angle Grinder — DPX-ACBAG.6",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "This 1800 W grinder runs on 220V AC and takes 100 / 115 / 125 mm grinding wheels."
+  },
+  {
+    "id": "dpx-acbag-7",
+    "name": "1800 W Corded Angle Grinder",
+    "manufacturerModel": "DPX-ACBAG.7",
+    "category": "Angle Grinders",
+    "voltage": "220V",
+    "power": "1800 W",
+    "speed": "5,000–11,000 rpm",
+    "discDiameter": "100 / 115 / 125 mm",
+    "details": {
+      "Motor": "48/45 brushless",
+      "Switch": "Mechanical side switch",
+      "Options": "Quick-change wheel guard and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 39,
+      "position": "bottom"
+    },
+    "image": "/media/dpx-acbag-7.webp",
+    "imageAlt": "1800 W Corded Angle Grinder — DPX-ACBAG.7",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "This 1800 W grinder runs on 220V AC and takes 100 / 115 / 125 mm grinding wheels."
+  },
+  {
+    "id": "dpx-acbag-8",
+    "name": "3500 W Corded Angle Grinder",
+    "manufacturerModel": "DPX-ACBAG.8",
+    "category": "Angle Grinders",
+    "voltage": "220V",
+    "power": "3500 W",
+    "speed": "7,500 rpm",
+    "discDiameter": "180 / 230 mm",
+    "details": {
+      "Motor": "72/50 brushless",
+      "Options": "Quick-change wheel guard and anti-kickback"
+    },
+    "source": {
+      "file": "Professional Power Tools Catalog.pdf",
+      "page": 40,
+      "position": "top"
+    },
+    "image": "/media/dpx-acbag-8.webp",
+    "imageAlt": "3500 W Corded Angle Grinder — DPX-ACBAG.8",
+    "imageStatus": "AI illustration based on catalogue photo",
+    "supply": "corded",
+    "description": "This 3500 W grinder runs on 220V AC and takes 180 / 230 mm grinding wheels."
   }
 ]

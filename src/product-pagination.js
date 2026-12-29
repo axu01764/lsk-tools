@@ -4,8 +4,9 @@ export function readProductPage(path,search=''){
   const page=Number(raw);
   return Number.isSafeInteger(page)&&page>0?page:1;
 }
-export function productArchiveHref(base,page,query=''){
+export function productArchiveHref(base,page,query='',supply=''){
   const params=new URLSearchParams();
+  if(supply)params.set("type",supply);
   if(query.trim())params.set('q',query.trim());
   // HTML entry points are used by isolated development fixtures.
   if(base.endsWith('.html')&&page>1)params.set('page',String(page));

@@ -25,7 +25,7 @@ for (const item of products) {
   assert.ok(!sources.has(position),'Reused source position '+position);
   sources.add(position);
   assert.ok(matchesProduct(item,model),id+' search');
-  assert.ok(Object.keys(specLabels).some(k=>k!=='manufacturerModel' && item[k]),id+' lacks specifications');
+  assert.ok(Object.keys(item.details||{}).length || Object.keys(specLabels).some(k=>k!=='manufacturerModel' && item[k]),id+' lacks specifications');
   assert.ok(!images.has(image) && image==='/media/'+id+'.webp',id+' needs a unique WebP');
   images.add(image);
   const data=readFileSync(new URL('../public'+image,import.meta.url));

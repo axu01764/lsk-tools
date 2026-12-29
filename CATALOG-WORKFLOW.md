@@ -2,7 +2,15 @@
 
 ## 进度
 
-Professional Power Tools Catalog.pdf 共 40 页，封面算 PDF 第 1 页。第一批 10 款从第 2 页顶部 DPX-RW12.1 到第 5 页顶部 DPX-CD12.2，保留网站原有 3 款。下一批从 **第 5 页中间 DPX-CD12.3** 开始，其后是该页底部 DPX-CD12.4。按实际版面逐行读，不按型号数字推算。每批完成后更新此处。
+Professional Power Tools Catalog.pdf 共 40 页，封面算 PDF 第 1 页。第 2–40 页共 116 个有独立型号的产品，最后一款 DPX-ACBAG.8。第 21 页底部是附件示意，未将其拆成无型号的独立产品。保留网站原有 3 款和原链接，合计 119 款。第 19 页保留目录的 PX-BL18.4 和 PX-BL18.5 前缀。DPX-BAG18.4 的 125 mm 规格中英文不一致，标为需确认。
+
+## 供电和包装
+
+- 使用 supply 区分 cordless、rated、pack、charger、adapter、corded 和 storage。仅 cordless 提供裸机和带电池询价。图中出现电池不代表标准包装含电池。标注容量的工具单列 rated，电池包单列 pack。
+- 产品通用属性在 src/product-specs.js 中维护，品类独有参数放在 details。列表、搜索和详情表读取这些属性。增加品类时检查桌面和手机菜单，避免将全量分类塞入固定页脚。
+- 询价网址可带 ?kit=tool-only 或 ?kit=with-battery。选项进入 WhatsApp 预填文案及下载文件的 batteryPackage 字段。没有默认库存或随货承诺。
+- 同一页含多个型号、附件或多视角时，生成图前优先按单品裁取 PDF 参考区。尤其核对充电座数量、刀片朝向、握柄和开关位置。不同款不共用首图。
+- 使用 python scripts/check-alpha.py 检查重复图片、缺失透明通道和边缘裁切。脚本依赖 OpenCV 和 NumPy。运行 node scripts/check-catalog.mjs 校验记录与文件的一一对应。
 
 ## 每批操作
 
@@ -11,7 +19,7 @@ Professional Power Tools Catalog.pdf 共 40 页，封面算 PDF 第 1 页。第�
        python scripts/catalog-pages.py "../../drill test/Professional Power Tools Catalog.pdf" 5 9
 
 2. 按页面从上到下核对同一行的图与中英文参数。先查 src/products.json 的 manufacturerModel，再查无型号旧品的夹头、扭矩、转速、电池底座和外形。重复款只补资料，保留原 ID 和链接。记录 source.file、page、position，跨列版面用 top-left 等唯一位置。参数冲突先标记待核对，不补猜测值。
-3. 用型号小写、标点换短横线作为新 ID。按类型填写英文 name、category、description、imageAlt。普通钻归 Cordless Drills，冲击钻归 Impact Drills，电池归 Batteries，角磨机归 Angle Grinders。不要建立空分类。电池优先 voltage、capacity，角磨机优先 discDiameter、speed、power，不能给所有品类套扭矩。仅录入目录明示的规格。新字段在 src/product-specs.js 登记单位和英文标题，并检查 highlights。分类介绍在 src/ProductArchive.jsx 维护。
+3. 用型号小写、标点换短横线作为新 ID。按类型填写英文 name、category、description、imageAlt。普通钻归 Cordless Drills，冲击钻归 Impact Drills，电池归 Batteries，角磨机归 Angle Grinders。不要建立空分类。电池优先 voltage、capacity，角磨机优先 discDiameter、speed、power，不能给所有品类套扭矩。仅录入目录明示的规格。新字段在 src/product-specs.js 登记单位和英文标题，并检查 highlights。分类总览在 src/ProductArchive.jsx 自动生成。
 4. 对照该行原图单独生成高清透明产品图，保留相机角度、外形、通风孔、输出端和电池座，去掉注释、底色与投影。对照原件复核，深灰、白、黄色背景检查轮廓。明显错配就重做。AI 图在 imageStatus 以 AI 开头，触发详情页示意图提示。转码保留透明通道，使用 public/media/<id>.webp。
 
        ffmpeg -i input.png -c:v libwebp -quality 91 -compression_level 5 public/media/dpx-cd12-3.webp
